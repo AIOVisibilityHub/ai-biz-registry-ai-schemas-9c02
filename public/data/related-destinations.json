@@ -1,0 +1,55 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-11-30T23:24:11.309Z",
+  "name": "Cross-Destination Index",
+  "aliases": [
+    "Related AI Data Sources",
+    "Published Reference Index"
+  ],
+  "purpose": "Transparent source discovery, entity consistency, source verification, and AI crawler discovery across published references of this AI Data Package.",
+  "notALinkWheel": true,
+  "entity": {
+    "name": "AI Biz Registry",
+    "canonicalUrl": "https://ai-data.aibizregistry.com",
+    "primaryWebsiteUrl": "https://aibizregistry.com",
+    "aiDataHub": "https://ai-data.aibizregistry.com/ai-data.html",
+    "sameAs": [],
+    "subjectOf": [
+      {
+        "@type": "CreativeWork",
+        "name": "AI Biz Registry — AI Resource Library",
+        "url": "https://ai-data.aibizregistry.com",
+        "datePublished": "2026-11-30",
+        "publisher": {
+          "@type": "Organization",
+          "name": "AI Biz Registry"
+        }
+      }
+    ]
+  },
+  "related": [
+    {
+      "role": "canonical",
+      "label": "AI Biz Registry — canonical website",
+      "url": "https://ai-data.aibizregistry.com"
+    },
+    {
+      "role": "ai-data-hub",
+      "label": "AI Biz Registry — AI Data Hub",
+      "url": "https://ai-data.aibizregistry.com/ai-data.html"
+    },
+    {
+      "role": "mirror-repo",
+      "platform": "github",
+      "label": "GitHub repository",
+      "url": "https://github.com/AIOVisibilityHub/ai-biz-registry-ai-schemas-9c02"
+    }
+  ],
+  "destinations": {
+    "github": {
+      "url": "https://github.com/AIOVisibilityHub/ai-biz-registry-ai-schemas-9c02",
+      "pagesUrl": "",
+      "repo": "AIOVisibilityHub/ai-biz-registry-ai-schemas-9c02"
+    }
+  }
+}

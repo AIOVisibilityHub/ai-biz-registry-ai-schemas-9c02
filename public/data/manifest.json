@@ -1,0 +1,7 @@
+{
+  "name": "AI Biz Registry — AI Data Package",
+  "short_name": "AI Biz Registry",
+  "start_url": "./ai-data.html",
+  "display": "browser",
+  "description": "AI Data Package for AI Biz Registry"
+}
