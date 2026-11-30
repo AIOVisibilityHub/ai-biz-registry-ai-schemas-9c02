@@ -1,0 +1,367 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-11-30T23:24:11.312Z",
+  "client": {
+    "name": "AI Biz Registry",
+    "canonicalUrl": "https://ai-data.aibizregistry.com",
+    "primaryWebsiteUrl": "https://aibizregistry.com",
+    "pagesUrl": "https://ai-data.aibizregistry.com",
+    "phone": "(949) 826-7023",
+    "email": "jacqui@aiovisibility.com",
+    "locations": [
+      {
+        "name": "AI Biz Registry Office",
+        "address": "301 Bayview Cir",
+        "city": "Newport Beach",
+        "state": "CA",
+        "zip": "92660",
+        "phone": "(949) 826-7023",
+        "email": "jacqui@aiovisibility.com"
+      }
+    ],
+    "services": [
+      "Formation State Comparison (Wyoming",
+      "Nevada",
+      "Delaware vs. Home State)",
+      "Home-State Foreign Qualification Cost Analysis",
+      "Reviewed Structured Business Directory Listings",
+      "Formation & Home-State Cost Calculator",
+      "State Privacy Comparison Tool",
+      "Day-One Directory & Visibility Planner",
+      "New Business AI-Era Launch Checklist",
+      "Schema Structured Data Integration for Business Profiles",
+      "IndexNow and Sitemap Discovery Setup",
+      "AI Visibility & Citation Consulting"
+    ],
+    "cities": [
+      "United States"
+    ],
+    "jurisdictions": []
+  },
+  "package": {
+    "totalFiles": 55,
+    "totalBytes": 218070,
+    "stats": {
+      "faqs": 13,
+      "helpArticles": 0,
+      "services": 12,
+      "webpages": 0,
+      "personnel": 6,
+      "products": 2,
+      "locations": 1,
+      "awards": 0,
+      "caseStudies": 0,
+      "organization": 1,
+      "press": 0,
+      "reviews": 0,
+      "qna": 0,
+      "research": 0,
+      "total": 35
+    }
+  },
+  "entrypoints": {
+    "aiData": "ai-data.html",
+    "index": "index.html",
+    "llms": "llms.txt",
+    "aiSitemap": "ai-sitemap.xml",
+    "sitemap": "sitemap.xml",
+    "manifest": "data/publishing-manifest.json",
+    "canonicalManifest": "data/publishing-manifest.json",
+    "readme": "README.md"
+  },
+  "categories": {
+    "faqs": [
+      {
+        "path": "faqs/are-you-a-law-firm-or-do-you-file-my-llc.json",
+        "bytes": 889,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/who-is-this-site-for.json",
+        "bytes": 843,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/if-i-form-in-wyoming-nevada-or-delaware-do-i-still-have-to-register-in-my-home-s.json",
+        "bytes": 1205,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-should-i-use-the-cost-calculator.json",
+        "bytes": 1112,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-the-tools-choose-a-state-or-file-anything-for-me.json",
+        "bytes": 1012,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-does-a-registry-listing-include-and-what-does-it-cost.json",
+        "bytes": 1272,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-i-need-a-website-first.json",
+        "bytes": 825,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-does-review-mean-and-does-applying-publish-my-listing.json",
+        "bytes": 1166,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-you-guarantee-that-ai-systems-or-google-will-show-my-business.json",
+        "bytes": 982,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-i-correct-or-remove-my-listing.json",
+        "bytes": 880,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-is-the-difference-between-a-registry-listing-and-a-websitebuiltforai-com-si.json",
+        "bytes": 1205,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-does-ai-visibility-solutions-do-and-is-it-required.json",
+        "bytes": 1032,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-is-savesetup.json",
+        "bytes": 827,
+        "purpose": "schema"
+      }
+    ],
+    "services": [
+      {
+        "path": "services/formation-state-comparison-wyoming-service.json",
+        "bytes": 458,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/nevada-service.json",
+        "bytes": 400,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/delaware-vs-home-state-service.json",
+        "bytes": 436,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/home-state-foreign-qualification-cost-analysis-service.json",
+        "bytes": 480,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/reviewed-structured-business-directory-listings-service.json",
+        "bytes": 482,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/formation-home-state-cost-calculator-service.json",
+        "bytes": 464,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/state-privacy-comparison-tool-service.json",
+        "bytes": 446,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/day-one-directory-visibility-planner-service.json",
+        "bytes": 464,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/new-business-ai-era-launch-checklist-service.json",
+        "bytes": 460,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/schema-structured-data-integration-for-business-profiles-service.json",
+        "bytes": 500,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/indexnow-and-sitemap-discovery-setup-service.json",
+        "bytes": 460,
+        "purpose": "schema"
+      },
+      {
+        "path": "services/ai-visibility-citation-consulting-service.json",
+        "bytes": 458,
+        "purpose": "schema"
+      }
+    ],
+    "team": [
+      {
+        "path": "team/jacqui-abrams-profile.json",
+        "bytes": 1134,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/jacqui-abrams-united-states.json",
+        "bytes": 1132,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/jacqui-abrams-business-registry-operations-united-states-faq.json",
+        "bytes": 1420,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/jacqui-abrams-listing-verification-united-states-faq.json",
+        "bytes": 1388,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/jacqui-abrams-customer-support-united-states-faq.json",
+        "bytes": 1372,
+        "purpose": "schema"
+      },
+      {
+        "path": "team/jacqui-abrams-ai-visibility-planning-united-states-faq.json",
+        "bytes": 1396,
+        "purpose": "schema"
+      }
+    ],
+    "products": [
+      {
+        "path": "products/ai-biz-registry-directory-listing-united-states.json",
+        "bytes": 598,
+        "purpose": "schema"
+      },
+      {
+        "path": "products/website-built-for-ai-website-package-united-states.json",
+        "bytes": 588,
+        "purpose": "schema"
+      }
+    ],
+    "locations": [
+      {
+        "path": "locations/ai-biz-registry-office.json",
+        "bytes": 316,
+        "purpose": "schema"
+      }
+    ],
+    "organization": [
+      {
+        "path": "organization/ai-biz-registry-organization.json",
+        "bytes": 2249,
+        "purpose": "schema"
+      }
+    ],
+    "public": [
+      {
+        "path": "index.html",
+        "bytes": 13049,
+        "purpose": "LLM-optimized public page"
+      },
+      {
+        "path": "about.html",
+        "bytes": 25866,
+        "purpose": "LLM-optimized public page"
+      },
+      {
+        "path": "services.html",
+        "bytes": 22104,
+        "purpose": "LLM-optimized public page"
+      },
+      {
+        "path": "contact.html",
+        "bytes": 11418,
+        "purpose": "LLM-optimized public page"
+      },
+      {
+        "path": "faqs.html",
+        "bytes": 39895,
+        "purpose": "LLM-optimized public page"
+      },
+      {
+        "path": "team-members.html",
+        "bytes": 20006,
+        "purpose": "LLM-optimized public page"
+      }
+    ],
+    "root": [
+      {
+        "path": "robots.txt",
+        "bytes": 307,
+        "purpose": "Robots policy"
+      },
+      {
+        "path": "llms.txt",
+        "bytes": 1566,
+        "purpose": "LLM hint"
+      },
+      {
+        "path": ".nojekyll",
+        "bytes": 0,
+        "purpose": "Disable Jekyll on GitHub Pages"
+      },
+      {
+        "path": "index.html",
+        "bytes": 349,
+        "purpose": "Landing page (redirects to ai-data.html)"
+      },
+      {
+        "path": "manifest.json",
+        "bytes": 199,
+        "purpose": "Web app manifest"
+      },
+      {
+        "path": "related-destinations.json",
+        "bytes": 1676,
+        "purpose": "Cross-Destination Index (Related AI Data Sources)"
+      },
+      {
+        "path": "ai-data.html",
+        "bytes": 24004,
+        "purpose": "Master AI data index"
+      },
+      {
+        "path": "llms-full.txt",
+        "bytes": 6372,
+        "purpose": "Extended LLM context"
+      },
+      {
+        "path": "llms-full.md",
+        "bytes": 6372,
+        "purpose": "Extended LLM context (markdown)"
+      },
+      {
+        "path": "full-context.md",
+        "bytes": 1580,
+        "purpose": "Full markdown context"
+      },
+      {
+        "path": "README.md",
+        "bytes": 6746,
+        "purpose": "Repository README"
+      },
+      {
+        "path": "ai-sitemap.xml",
+        "bytes": 5453,
+        "purpose": "AI sitemap"
+      },
+      {
+        "path": "sitemap.xml",
+        "bytes": 757,
+        "purpose": "Standard sitemap"
+      }
+    ]
+  },
+  "destinations": {
+    "github": {
+      "url": "https://github.com/AIOVisibilityHub/ai-biz-registry-ai-schemas-9c02",
+      "pagesUrl": "",
+      "repo": "AIOVisibilityHub/ai-biz-registry-ai-schemas-9c02"
+    }
+  }
+}
