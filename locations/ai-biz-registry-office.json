@@ -1,0 +1,14 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "AI Biz Registry - AI Biz Registry Office",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "301 Bayview Cir",
+    "addressLocality": "Newport Beach",
+    "addressRegion": "CA",
+    "postalCode": "92660"
+  },
+  "telephone": "(949) 826-7023",
+  "url": "https://aibizregistry.com"
+}

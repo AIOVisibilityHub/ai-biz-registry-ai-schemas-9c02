@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "name": "How should I use the cost calculator?",
+  "description": "Choose your entity type, formation state, and home state to explore a planning scenario. Read the initial and ongoing charges separately, then check the dated o",
+  "url": "https://aibizregistry.com/faq/how-should-i-use-the-cost-calculator",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How should I use the cost calculator?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Choose your entity type, formation state, and home state to explore a planning scenario. Read the initial and ongoing charges separately, then check the dated official sources. The government-cost subtotal is partial: unconfirmed, variable, or unparsed charges stay outside it and are listed separately. Registered-agent estimates are separate from government fees, and registry or website offers are not government costs. This is not a quote, a tax calculation, or a recommendation about where to form."
+      }
+    }
+  ],
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  }
+}

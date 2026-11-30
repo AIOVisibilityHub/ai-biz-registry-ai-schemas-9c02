@@ -1,0 +1,114 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "AI Biz Registry",
+  "url": "https://aibizregistry.com",
+  "description": "AI Biz Registry is an educational formation planning hub and structured business directory published by AI Visibility Solutions. It serves founders establishing new LLCs or corporations across all 50 U.S. states and Washington, D.C., who are evaluating Wyoming, Nevada, or Delaware for privacy and tax considerations. The platform distinguishes itself by providing transparent side-by-side foreign qualification fee comparisons alongside machine-readable, human-reviewed directory listings optimized for organic search and AI discovery.",
+  "telephone": "(949) 826-7023",
+  "email": "jacqui@aiovisibility.com",
+  "slogan": "Formation planning & structured business registry",
+  "legalName": "AI Visibility Solutions",
+  "areaServed": [
+    {
+      "@type": "Country",
+      "name": "United States"
+    }
+  ],
+  "employee": [
+    {
+      "@type": "Person",
+      "name": "Jacqui Abrams",
+      "jobTitle": "Publisher Representative"
+    }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "AI Biz Registry Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Formation State Comparison (Wyoming"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Nevada"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Delaware vs. Home State)"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Home-State Foreign Qualification Cost Analysis"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Reviewed Structured Business Directory Listings"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Formation & Home-State Cost Calculator"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "State Privacy Comparison Tool"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Day-One Directory & Visibility Planner"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "New Business AI-Era Launch Checklist"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Schema Structured Data Integration for Business Profiles"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "IndexNow and Sitemap Discovery Setup"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "AI Visibility & Citation Consulting"
+        }
+      }
+    ]
+  }
+}

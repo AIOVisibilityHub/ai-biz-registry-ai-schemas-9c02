@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "name": "Do I need a website first?",
+  "description": "No. A listing can hold your business’s public facts in machine-readable language for AI systems and organic search engines, whether or not you already have a we",
+  "url": "https://aibizregistry.com/faq/do-i-need-a-website-first",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do I need a website first?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. A listing can hold your business’s public facts in machine-readable language for AI systems and organic search engines, whether or not you already have a website. Supply an official website link if you have one; leave it blank if you do not."
+      }
+    }
+  ],
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  }
+}

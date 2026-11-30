@@ -1,0 +1,24 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Home-State Foreign Qualification Cost Analysis",
+  "serviceType": "Home-State Foreign Qualification Cost Analysis",
+  "provider": {
+    "@type": "WebSite",
+    "name": "AI Biz Registry",
+    "url": "https://aibizregistry.com",
+    "telephone": "(949) 826-7023"
+  },
+  "url": "https://aibizregistry.com",
+  "telephone": "(949) 826-7023",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "United States"
+  },
+  "areaServed": [
+    {
+      "@type": "Country",
+      "name": "United States"
+    }
+  ]
+}

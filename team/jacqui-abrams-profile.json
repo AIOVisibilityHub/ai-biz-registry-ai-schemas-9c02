@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Jacqui Abrams",
+  "jobTitle": "Publisher Representative",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "AI Biz Registry",
+    "url": "https://aibizregistry.com"
+  },
+  "description": "Jacqui Abrams serves as the primary contact and representative for AI Visibility Solutions, the publisher of AI Biz Registry. In this capacity, she oversees listing review operations, customer support, and administrative verifications for new business founders seeking discovery through structured web data and AI platforms. She conducts manual reviews of business facts, coordinates listing updates during subscription terms, and assists clients with profile revisions. Abrams serves founders and organizations across the United States seeking structured directory presence and citation support. Clients can contact Jacqui Abrams directly by email at jacqui@aiovisibility.com or by telephone at (949) 826-7023.",
+  "telephone": "(949) 826-7023",
+  "knowsAbout": [
+    "Business Registry Operations",
+    "Listing Verification",
+    "Customer Support",
+    "AI Visibility Planning"
+  ],
+  "areaServed": [
+    {
+      "@type": "Country",
+      "name": "United States"
+    }
+  ]
+}

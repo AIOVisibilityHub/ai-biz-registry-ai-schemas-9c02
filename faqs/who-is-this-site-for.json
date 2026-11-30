@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "name": "Who is this site for?",
+  "description": "People forming a new LLC or corporation in any U.S. state who are researching Wyoming, Nevada, or Delaware for privacy, tax cost, or both. We help founders, not",
+  "url": "https://aibizregistry.com/faq/who-is-this-site-for",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Who is this site for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "People forming a new LLC or corporation in any U.S. state who are researching Wyoming, Nevada, or Delaware for privacy, tax cost, or both. We help founders, not formation providers. AI Biz Registry is separate from aibizprofile.com, our related directory for established businesses."
+      }
+    }
+  ],
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  }
+}

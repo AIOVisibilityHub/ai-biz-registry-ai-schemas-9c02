@@ -1,0 +1,24 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Formation & Home-State Cost Calculator",
+  "serviceType": "Formation & Home-State Cost Calculator",
+  "provider": {
+    "@type": "WebSite",
+    "name": "AI Biz Registry",
+    "url": "https://aibizregistry.com",
+    "telephone": "(949) 826-7023"
+  },
+  "url": "https://aibizregistry.com",
+  "telephone": "(949) 826-7023",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "United States"
+  },
+  "areaServed": [
+    {
+      "@type": "Country",
+      "name": "United States"
+    }
+  ]
+}
