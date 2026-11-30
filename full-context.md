@@ -18,6 +18,7 @@ AI Biz Registry publishes a structured AI Data Package designed for high-trust d
 - [canonical] AI Biz Registry — canonical website — https://ai-data.aibizregistry.com
 - [ai-data-hub] AI Biz Registry — AI Data Hub — https://ai-data.aibizregistry.com/ai-data.html
 - [mirror-repo] GitHub repository — https://github.com/AIOVisibilityHub/ai-biz-registry-ai-schemas-9c02
+- [mirror-pages] GitHub — AI Data Hub copy — https://aiovisibilityhub.github.io/ai-biz-registry-ai-schemas-9c02/ai-data.html
 
 Purpose: transparent source discovery, entity consistency, source verification, and AI crawler discovery. Not a link wheel. Source of truth: related-destinations.json.
 

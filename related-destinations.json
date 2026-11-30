@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-11-30T23:24:11.309Z",
+  "generatedAt": "2026-11-30T23:24:23.862Z",
   "name": "Cross-Destination Index",
   "aliases": [
     "Related AI Data Sources",
@@ -43,12 +43,18 @@
       "platform": "github",
       "label": "GitHub repository",
       "url": "https://github.com/AIOVisibilityHub/ai-biz-registry-ai-schemas-9c02"
+    },
+    {
+      "role": "mirror-pages",
+      "platform": "github",
+      "label": "GitHub — AI Data Hub copy",
+      "url": "https://aiovisibilityhub.github.io/ai-biz-registry-ai-schemas-9c02/ai-data.html"
     }
   ],
   "destinations": {
     "github": {
       "url": "https://github.com/AIOVisibilityHub/ai-biz-registry-ai-schemas-9c02",
-      "pagesUrl": "",
+      "pagesUrl": "https://aiovisibilityhub.github.io/ai-biz-registry-ai-schemas-9c02/",
       "repo": "AIOVisibilityHub/ai-biz-registry-ai-schemas-9c02"
     }
   }
