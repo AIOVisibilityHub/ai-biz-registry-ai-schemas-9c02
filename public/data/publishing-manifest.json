@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-01T00:26:23.297Z",
+  "generatedAt": "2026-12-01T00:26:33.562Z",
   "client": {
     "name": "AI Biz Registry",
     "canonicalUrl": "https://ai-data.aibizregistry.com",
@@ -40,7 +40,7 @@
   },
   "package": {
     "totalFiles": 151,
-    "totalBytes": 783857,
+    "totalBytes": 764127,
     "stats": {
       "faqs": 109,
       "helpArticles": 0,
@@ -740,32 +740,32 @@
     "public": [
       {
         "path": "index.html",
-        "bytes": 13051,
+        "bytes": 9641,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "about.html",
-        "bytes": 25867,
+        "bytes": 22603,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "services.html",
-        "bytes": 22104,
+        "bytes": 18535,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "contact.html",
-        "bytes": 11418,
+        "bytes": 8281,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "faqs.html",
-        "bytes": 292914,
+        "bytes": 289679,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "team-members.html",
-        "bytes": 20006,
+        "bytes": 16891,
         "purpose": "LLM-optimized public page"
       }
     ],
