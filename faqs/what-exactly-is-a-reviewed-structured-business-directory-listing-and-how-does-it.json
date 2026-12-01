@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/what-exactly-is-a-reviewed-structured-business-directory-listing-and-how-does-it",
+  "name": "What exactly is a reviewed structured business directory listing, and how does it work?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What exactly is a reviewed structured business directory listing, and how does it work?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A reviewed structured listing is most useful when you need business information presented consistently for people and machine-readable systems. AI Biz Registry’s listings are human-reviewed and organized around clear business identity, formation-planning details, and searchable attributes rather than relying on an unverified directory entry. Context: Structured profiles can make facts easier for automated systems to parse, but they do not guarantee crawling, rankings, citations, or inclusion in an AI-generated answer. Key factors: accuracy of the legal business name; formation state; entity type; website and contact details; and whether the description matches the business’s actual scope. Practical guidance: Prepare the exact information you want published and check it for consistency before submission or review. Update material changes promptly so the public record does not become stale. A reviewed listing is best treated as a clarity and data-quality asset, not a promise of visibility.",
+        "@type": "Answer",
+        "description": "It is a human-reviewed business profile organized into consistent, machine-readable fields such as business name, entity type, formation state, website, and description. AI Biz Registry focuses on formation-planning information for U.S. founders. Review improves clarity and reduces avoidable data errors, but it does not guarantee search rankings or AI-generated recommendations."
+      }
+    }
+  ],
+  "description": "It is a human-reviewed business profile organized into consistent, machine-readable fields such as business name, entity type, formation state, website, and des"
+}

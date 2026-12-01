@@ -1,0 +1,27 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "name": "How much should AI Biz Registry budget for AI visibility and citation consulting?",
+  "description": "There is no universal fee. Published industry guidance places one-time audits around the low-thousands range and ongoing programs from roughly low to mid four f",
+  "url": "https://aibizregistry.com/faq/how-much-should-ai-biz-registry-budget-for-ai-visibility-and-citation-consulting",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much should AI Biz Registry budget for AI visibility and citation consulting?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There is no standard price for AI visibility consulting; scope determines whether an audit, fixed project, or ongoing program makes sense. Published industry pricing commonly places audits in the low-thousands range and ongoing work from roughly low to mid four figures monthly, but AI Biz Registry’s cost would depend on the number of states, comparison topics, listings, platforms, and implementation responsibilities involved. Key factors include: - audit-only versus implementation support - one national directory versus many topic clusters - technical fixes and markup versus ongoing content work - monitoring frequency and reporting depth Practical guidance: request a written scope with deliverables, priority prompts, platforms checked, hours or milestones, and success measures. Compare providers by the evidence they will improve and the decisions they will support, not by the number of articles promised. A staged audit followed by a narrowly defined implementation sprint can limit risk while revealing whether broader support is justified.",
+        "description": "There is no universal fee. Published industry guidance places one-time audits around the low-thousands range and ongoing programs from roughly low to mid four figures monthly, with scope driving the difference. Ask for a written plan covering prompts, pages, directory fields, technical work, monitoring, and measurable outcomes."
+      }
+    }
+  ],
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  }
+}

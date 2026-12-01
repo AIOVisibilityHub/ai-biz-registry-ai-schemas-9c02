@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/what-information-do-i-need-before-deciding-between-delaware-and-my-home-state",
+  "name": "What information do I need before deciding between Delaware and my home state?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What information do I need before deciding between Delaware and my home state?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The right comparison starts with the business’s actual facts, not the state’s reputation. Gather the owner’s operating state, entity type, expected revenue model, employees, property, funding plans, privacy priorities, and tolerance for recurring administration.\n\nContext: The same Delaware-versus-home-state answer can change for a local consultant, an online seller with inventory, a multistate employer, or a venture-backed technology company. Missing documentation can also delay qualification because some states require proof that the entity exists and is in good standing elsewhere.\n\nKey factors:\n- Where decisions and daily work occur.\n- Where employees, inventory, and property are located.\n- LLC versus corporation goals.\n- Expected financing, expansion, and exit plans.\n\nPractical guidance: Prepare a state-by-state worksheet and collect formation documents, ownership information, and any required good-standing certificate before requesting comparisons. AI Biz Registry’s human-reviewed directory format can help organize the options without treating every founder as the same case.\n\nGood planning turns a broad state debate into a specific, documentable decision.",
+        "@type": "Answer",
+        "description": "Gather your operating state, entity preference, employees, property, inventory, funding plans, privacy goals, expected expansion, and tolerance for recurring filings. Also prepare formation and ownership documents, because a later foreign-qualification filing may require proof that the entity exists and is in good standing."
+      }
+    }
+  ],
+  "description": "Gather your operating state, entity preference, employees, property, inventory, funding plans, privacy goals, expected expansion, and tolerance for recurring fi"
+}

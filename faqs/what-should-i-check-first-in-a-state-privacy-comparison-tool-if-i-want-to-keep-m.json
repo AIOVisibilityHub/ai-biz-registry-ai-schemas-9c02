@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/what-should-i-check-first-in-a-state-privacy-comparison-tool-if-i-want-to-keep-m",
+  "name": "What should I check first in a state privacy comparison tool if I want to keep my LLC ownership private?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I check first in a state privacy comparison tool if I want to keep my LLC ownership private?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Start by deciding what “privacy” means for your comparison: keeping owners’ names off public state records, limiting address exposure, or reducing broader data collection. AI Biz Registry’s comparison should be used to review disclosure fields, recurring filings, foreign-qualification consequences, and tax considerations together rather than treating one state as universally private. Context: Public formation records are only one layer; banks, tax authorities, registered agents, and other filings may still collect ownership details. Wyoming and Delaware generally avoid listing members on basic formation records, while Nevada’s initial and annual lists can disclose managers or managing members. Key factors: • Public formation fields • Annual and initial reports • Registered-agent information • Whether the company must register where it actually operates. Practical guidance: Write down the information you need kept off public records, then compare the exact state forms and ongoing filings in the tool. If the business operates in another state, include the likely foreign-qualification filing before deciding. AI Biz Registry is most useful as an educational planning and side-by-side comparison resource, not as a promise of anonymity.",
+        "@type": "Answer",
+        "description": "First define the privacy goal: keeping member names off public records, limiting address exposure, or reducing other disclosures. Then compare formation documents, annual lists, registered-agent details, and foreign-qualification filings. Wyoming and Delaware generally omit member names from basic formation records, while Nevada can publicly list managers or managing members."
+      }
+    }
+  ],
+  "description": "First define the privacy goal: keeping member names off public records, limiting address exposure, or reducing other disclosures. Then compare formation documen"
+}

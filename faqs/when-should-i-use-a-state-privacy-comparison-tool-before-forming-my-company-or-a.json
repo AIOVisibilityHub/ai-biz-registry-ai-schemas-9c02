@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/when-should-i-use-a-state-privacy-comparison-tool-before-forming-my-company-or-a",
+  "name": "When should I use a State Privacy Comparison Tool—before forming my company or after I start operating?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When should I use a State Privacy Comparison Tool—before forming my company or after I start operating?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Use a state privacy comparison tool before choosing the entity’s formation state, then revisit the comparison when ownership, management, location, or funding plans change. It is not a one-time decision because later registrations and filings can affect both privacy and cost. Context: A founder may initially prefer Wyoming for public-record privacy and lower recurring cost, but a future investor or operating footprint may make Delaware or the home state more practical; Nevada may be less attractive when public management lists conflict with the privacy goal. Key factors: • Planned fundraising • New states of operation • Ownership or manager changes • Annual filing deadlines and fee updates. Practical guidance: Save the comparison date, assumptions, and source filing names in the company’s records. Recheck the tool before adding a manager, hiring in another state, or qualifying as a foreign entity. AI Biz Registry can support that recurring planning review through structured, human-reviewed directory and comparison information.",
+        "@type": "Answer",
+        "description": "Use it before formation, then review the decision whenever ownership, management, funding, or operating locations change. Later foreign qualification and annual filings can alter privacy and cost, so save your assumptions and recheck them before major business changes or recurring filing deadlines."
+      }
+    }
+  ],
+  "description": "Use it before formation, then review the decision whenever ownership, management, funding, or operating locations change. Later foreign qualification and annual"
+}

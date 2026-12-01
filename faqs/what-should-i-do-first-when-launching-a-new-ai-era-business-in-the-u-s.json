@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/what-should-i-do-first-when-launching-a-new-ai-era-business-in-the-u-s",
+  "name": "What should I do first when launching a new AI-era business in the U.S.?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do first when launching a new AI-era business in the U.S.?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Start by deciding where the business is actually operated, who owns it, how it will earn revenue, and whether outside investment is likely. Then choose an entity, state, registered agent, tax setup, banking plan, and AI-use controls in that order. A checklist is most useful when it separates formation choices from launch tasks that can wait.",
+        "@type": "Answer",
+        "description": "First identify your operating state, owners, revenue model, funding plans, and data or AI risks. Then choose the entity and formation state, appoint a registered agent, obtain tax identifiers, open business banking, document ownership, and create basic AI-use and privacy procedures before accepting customers."
+      }
+    }
+  ],
+  "description": "First identify your operating state, owners, revenue model, funding plans, and data or AI risks. Then choose the entity and formation state, appoint a registere"
+}

@@ -1,19 +1,8 @@
 {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "name": "Are you a law firm or do you file my LLC?",
-  "description": "No. AI Biz Registry is an educational planning hub and business registry, not a law firm or accounting firm. This site does not sell incorporation or file LLC,",
   "url": "https://aibizregistry.com/faq/are-you-a-law-firm-or-do-you-file-my-llc",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Are you a law firm or do you file my LLC?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. AI Biz Registry is an educational planning hub and business registry, not a law firm or accounting firm. This site does not sell incorporation or file LLC, corporation, or foreign-registration documents. Our guides and tools are not legal, tax, or financial advice."
-      }
-    }
-  ],
+  "name": "Are you a law firm or do you file my LLC?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
   "speakable": {
     "@type": "SpeakableSpecification",
     "cssSelector": [
@@ -22,5 +11,16 @@
       ".faq-answer",
       "[itemprop=\"acceptedAnswer\"]"
     ]
-  }
+  },
+  "mainEntity": [
+    {
+      "name": "Are you a law firm or do you file my LLC?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "No. AI Biz Registry is an educational planning hub and business registry, not a law firm or accounting firm. This site does not sell incorporation or file LLC, corporation, or foreign-registration documents. Our guides and tools are not legal, tax, or financial advice.",
+        "@type": "Answer"
+      }
+    }
+  ],
+  "description": "No. AI Biz Registry is an educational planning hub and business registry, not a law firm or accounting firm. This site does not sell incorporation or file LLC,"
 }

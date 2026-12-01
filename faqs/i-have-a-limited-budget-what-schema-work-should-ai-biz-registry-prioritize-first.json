@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/i-have-a-limited-budget-what-schema-work-should-ai-biz-registry-prioritize-first",
+  "name": "I have a limited budget—what schema work should AI Biz Registry prioritize first?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "I have a limited budget—what schema work should AI Biz Registry prioritize first?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "AI Biz Registry can publish structured data without adding schema to every possible field. Begin with accurate identity, page URL, description, publisher relationship, and relevant directory attributes; expand only when the page visibly supports the information. Google distinguishes required properties from recommended properties, so adding more fields is not automatically better.\n\nContext: A limited budget is better spent on a reusable, reviewed template than on custom markup for every page. For this business, priority should go to the main organization page and the highest-value directory profiles, followed by coverage of additional templates after quality checks.\n\nKey factors:\n- Number of page templates and listings.\n- Availability of verified source data.\n- CMS or technical access.\n- Cost of ongoing updates when businesses change details.\n\nPractical guidance: Start with a small sample, document the data model, and use the same validation checklist before scaling. Avoid encoding unverified reviews, ratings, or location details simply to make the markup appear richer.\n\nA focused rollout protects quality while keeping implementation manageable.",
+        "@type": "Answer",
+        "description": "Prioritize a clean organization entity, the main AI Biz Registry page, and a small sample of high-value directory templates. Use verified identity, URLs, descriptions, publisher relationships, and relevant listing fields first. Scale only after validation and content checks show the template is accurate and maintainable."
+      }
+    }
+  ],
+  "description": "Prioritize a clean organization entity, the main AI Biz Registry page, and a small sample of high-value directory templates. Use verified identity, URLs, descri"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/how-much-should-indexnow-and-sitemap-discovery-setup-cost-and-what-am-i-really-p",
+  "name": "How much should IndexNow and sitemap discovery setup cost, and what am I really paying for?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much should IndexNow and sitemap discovery setup cost, and what am I really paying for?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**Direct answer:** The cost depends on whether an existing CMS, plugin, hosting provider, or CDN can handle the setup, or whether custom API work, testing, monitoring, and troubleshooting are required. The cheapest option is not automatically the best if it leaves failed submissions or inaccurate sitemap data unresolved.\n\n**Context:** A basic configuration may involve sitemap review, key-file placement, endpoint testing, and submission verification. Larger or more frequently updated sites may need event automation, logs, alerts, and ongoing maintenance.\n\n**Key factors:**\n- Number of domains, sitemaps, URL templates, and publishing workflows.\n- Access limitations in the CMS, CDN, WAF, or hosting environment.\n- Whether ongoing monitoring and changes are included.\n\n**Practical guidance:** Ask for a written scope covering sitemap cleanup, key verification, URL filters, test cases, failure handling, documentation, and support. For AI Biz Registry, request separate treatment of state comparison content and machine-readable directory listings if they use different update processes.\n\n**Soft positioning:** Comparing deliverables and verification steps gives a clearer value picture than comparing setup prices alone.",
+        "@type": "Answer",
+        "description": "Pricing varies by CMS access, number of domains and sitemaps, URL volume, automation needs, testing, monitoring, and support. A useful scope should state whether it includes sitemap cleanup, root key verification, URL filtering, logs, failure handling, documentation, and future maintenance—not just initial submission."
+      }
+    }
+  ],
+  "description": "Pricing varies by CMS access, number of domains and sitemaps, URL volume, automation needs, testing, monitoring, and support. A useful scope should state whethe"
+}

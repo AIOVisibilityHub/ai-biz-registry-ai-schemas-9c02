@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/what-should-i-do-first-with-the-day-one-directory-visibility-planner-if-i-have-n",
+  "name": "What should I do first with the Day-One Directory & Visibility Planner if I have not formed my company yet?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do first with the Day-One Directory & Visibility Planner if I have not formed my company yet?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Start by treating the planner as a decision and visibility worksheet, not as proof that forming in another state automatically saves money. It helps organize your intended operating state, entity type, privacy priorities, tax questions, registry details, and directory information before you commit.\n\nContext: Founders often compare Wyoming, Nevada, and Delaware without first asking where the company will actually operate. If the business has a physical presence, employees, or regular activity elsewhere, registering in the formation state may not eliminate obligations in the operating state.\n\nKey factors:\n- Main operating state and physical presence\n- LLC versus corporation and likely funding plans\n- Privacy preferences and public filing information\n- Formation, annual, registered-agent, and possible foreign-qualification costs\n\nPractical guidance: Write down your real operating location, expected customers, employees, funding plans, and first-year budget. Use those facts to compare the total setup and maintenance picture rather than focusing only on the advertised formation fee.\n\nThe Day-One Directory & Visibility Planner is most useful when those decisions are documented before directory and registry information is published.",
+        "@type": "Answer",
+        "description": "Begin with your actual operating state, entity type, privacy priorities, funding plans, and total first-year budget. Compare Wyoming, Nevada, and Delaware only after recording those facts, because a low formation fee may not reflect foreign-qualification or recurring obligations where the business operates."
+      }
+    }
+  ],
+  "description": "Begin with your actual operating state, entity type, privacy priorities, funding plans, and total first-year budget. Compare Wyoming, Nevada, and Delaware only"
+}

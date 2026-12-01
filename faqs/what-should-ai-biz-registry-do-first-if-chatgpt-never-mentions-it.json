@@ -1,0 +1,27 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "name": "What should AI Biz Registry do first if ChatGPT never mentions it?",
+  "description": "Start with a baseline audit of the questions founders ask, then check whether AI Biz Registry has consistent business details, clear state-comparison pages, mac",
+  "url": "https://aibizregistry.com/faq/what-should-ai-biz-registry-do-first-if-chatgpt-never-mentions-it",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What should AI Biz Registry do first if ChatGPT never mentions it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AI Visibility & Citation Consulting can help AI systems understand and reference AI Biz Registry’s formation-planning resources and structured directory listings, but no consultant can guarantee inclusion in a particular answer. Start by defining the exact questions founders ask, such as comparing Wyoming, Nevada, and Delaware or estimating foreign qualification costs. The work should connect those questions to clear pages, consistent business data, machine-readable markup, and human-reviewed directory information. Key factors include: - whether state comparisons are current and clearly sourced - whether listings describe AI Biz Registry consistently - whether pages answer one founder question directly - whether performance is tracked across a fixed prompt set Practical guidance: request a baseline showing current mentions, citations, competitors, missing evidence, and priority fixes. For a limited budget, address entity consistency and the most commercially important comparison pages before commissioning broad content production. A focused audit is often the sensible first engagement for AI Biz Registry.",
+        "description": "Start with a baseline audit of the questions founders ask, then check whether AI Biz Registry has consistent business details, clear state-comparison pages, machine-readable listings, and credible supporting references. Fix the highest-impact gaps first, and track the same prompts over time rather than relying on occasional manual searches."
+      }
+    }
+  ],
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  }
+}

@@ -1,19 +1,8 @@
 {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "name": "Can I correct or remove my listing?",
-  "description": "Yes. A verified owner can request corrections, updates, or removal by contacting Jacqui at jacqui@aiovisibility.com or (949) 826-7023. Owner-supplied listing up",
   "url": "https://aibizregistry.com/faq/can-i-correct-or-remove-my-listing",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Can I correct or remove my listing?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. A verified owner can request corrections, updates, or removal by contacting Jacqui at jacqui@aiovisibility.com or (949) 826-7023. Owner-supplied listing updates during the paid year are included. We may need to verify that you represent the business before making changes."
-      }
-    }
-  ],
+  "name": "Can I correct or remove my listing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
   "speakable": {
     "@type": "SpeakableSpecification",
     "cssSelector": [
@@ -22,5 +11,16 @@
       ".faq-answer",
       "[itemprop=\"acceptedAnswer\"]"
     ]
-  }
+  },
+  "mainEntity": [
+    {
+      "name": "Can I correct or remove my listing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes. A verified owner can request corrections, updates, or removal by contacting Jacqui at jacqui@aiovisibility.com or (949) 826-7023. Owner-supplied listing updates during the paid year are included. We may need to verify that you represent the business before making changes.",
+        "@type": "Answer"
+      }
+    }
+  ],
+  "description": "Yes. A verified owner can request corrections, updates, or removal by contacting Jacqui at jacqui@aiovisibility.com or (949) 826-7023. Owner-supplied listing up"
 }

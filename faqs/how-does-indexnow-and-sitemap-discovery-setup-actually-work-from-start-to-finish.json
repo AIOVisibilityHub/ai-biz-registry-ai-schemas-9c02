@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/how-does-indexnow-and-sitemap-discovery-setup-actually-work-from-start-to-finish",
+  "name": "How does IndexNow and sitemap discovery setup actually work from start to finish?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does IndexNow and sitemap discovery setup actually work from start to finish?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**Direct answer:** A reliable setup normally involves generating or reviewing the XML sitemap, checking canonical and indexability rules, hosting an IndexNow key file at the domain root, connecting publication events to IndexNow, and testing the resulting requests. The exact implementation depends on the CMS, hosting stack, and available plugin or API support.\n\n**Context:** IndexNow documentation supports CMS, hosting-provider, SEO-plugin, and manual API approaches. Manual implementation requires key verification and URL submission, while automated integrations reduce repeated hand work but need monitoring.\n\n**Key factors:**\n- The key file must be publicly retrievable and contain the expected key.\n- Submission should target actual new, changed, or deleted URLs.\n- Logs should capture response status and failed requests.\n\n**Practical guidance:** Provide access to the sitemap location, robots.txt, CMS publishing workflow, CDN or WAF details, and a test URL. For AI Biz Registry, include both directory and formation-planning templates so testing covers the site’s different page types.\n\n**Soft positioning:** Clear ownership of the publishing trigger and error logs matters as much as the initial configuration.",
+        "@type": "Answer",
+        "description": "The process is: review the sitemap, exclude noncanonical or non-indexable URLs, create and host an IndexNow key file at the domain root, connect URL-change events or an API, submit the sitemap separately, and test logs and responses. CMS, hosting, CDN, and page-template differences determine the final implementation."
+      }
+    }
+  ],
+  "description": "The process is: review the sitemap, exclude noncanonical or non-indexable URLs, create and host an IndexNow key file at the domain root, connect URL-change even"
+}

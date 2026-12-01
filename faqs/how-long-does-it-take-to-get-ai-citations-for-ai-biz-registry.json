@@ -1,0 +1,27 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "name": "How long does it take to get AI citations for AI Biz Registry?",
+  "description": "There is no reliable guaranteed timeline. Technical and content fixes may be completed quickly, but citation changes can take weeks or longer and depend on comp",
+  "url": "https://aibizregistry.com/faq/how-long-does-it-take-to-get-ai-citations-for-ai-biz-registry",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How long does it take to get AI citations for AI Biz Registry?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Expect measurement to take longer than a technical cleanup, and treat early movement as directional rather than conclusive. Industry pricing and guidance commonly distinguish quick technical changes from citation growth that may require several weeks or more, while results vary by competition, scope, content quality, and how often the underlying information is updated. For AI Biz Registry, timing may also depend on how many states, entity types, and fee comparisons are included. Key factors include: - whether the site already has clear authoritative pages - how quickly technical and editorial changes are published - the consistency of directory and business information - how many engines and prompts are being monitored Practical guidance: establish a baseline before changes, review progress on a fixed schedule, and compare the same prompts rather than changing the test set whenever results look weak. A six-to-twelve-week project can be useful for foundational work, but ongoing monitoring may be needed for a broad U.S. directory. Plan around measurable improvements in cited pages, qualified visits, and useful founder actions—not a guaranteed date for inclusion.",
+        "description": "There is no reliable guaranteed timeline. Technical and content fixes may be completed quickly, but citation changes can take weeks or longer and depend on competition, page quality, external corroboration, and update frequency. Track fixed founder prompts, cited pages, qualified visits, and inquiries rather than expecting an instant result."
+      }
+    }
+  ],
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  }
+}

@@ -1,19 +1,8 @@
 {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "name": "What is the difference between a registry listing and a websitebuiltforai.com site?",
-  "description": "The registry listing is one reviewed page on AI Biz Registry. The optional website offer is a separate business website, planned at $749 basic plus $149 per add",
   "url": "https://aibizregistry.com/faq/what-is-the-difference-between-a-registry-listing-and-a-websitebuiltforai-com-si",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What is the difference between a registry listing and a websitebuiltforai.com site?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The registry listing is one reviewed page on AI Biz Registry. The optional website offer is a separate business website, planned at $749 basic plus $149 per added page: a trust-first homepage, only real reviews, service pages with their own FAQs, per-page structured data, and AI discovery files at that site’s root. [WEBSITE BUILT FOR AI — BUILDER TO BE DECIDED; THIS SITE IS NOT YET A LIVE PRODUCT PAGE]. A separate website is not required for a listing."
-      }
-    }
-  ],
+  "name": "What is the difference between a registry listing and a websitebuiltforai.com site?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
   "speakable": {
     "@type": "SpeakableSpecification",
     "cssSelector": [
@@ -22,5 +11,16 @@
       ".faq-answer",
       "[itemprop=\"acceptedAnswer\"]"
     ]
-  }
+  },
+  "mainEntity": [
+    {
+      "name": "What is the difference between a registry listing and a websitebuiltforai.com site?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The registry listing is one reviewed page on AI Biz Registry. The optional website offer is a separate business website, planned at $749 basic plus $149 per added page: a trust-first homepage, only real reviews, service pages with their own FAQs, per-page structured data, and AI discovery files at that site’s root. A separate website is not required for a listing.",
+        "@type": "Answer"
+      }
+    }
+  ],
+  "description": "The registry listing is one reviewed page on AI Biz Registry. The optional website offer is a separate business website, planned at $749 basic plus $149 per add"
 }

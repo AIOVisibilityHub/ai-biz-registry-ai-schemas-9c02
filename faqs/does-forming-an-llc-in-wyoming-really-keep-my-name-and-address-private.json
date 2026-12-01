@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/does-forming-an-llc-in-wyoming-really-keep-my-name-and-address-private",
+  "name": "Does forming an LLC in Wyoming really keep my name and address private?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does forming an LLC in Wyoming really keep my name and address private?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Wyoming formation may provide more public privacy than states that require member or manager information on routine filings, but it is not complete secrecy. A registered agent still receives official notices, banks and payment platforms may require ownership information, and federal or state reporting rules can require disclosures.\n\nContext: Privacy also differs by entity type, filing document, business address, and the state where the company actually operates. Registering the Wyoming entity as a foreign business elsewhere may create additional public records.\n\nKey factors:\n- What names appear on formation and annual filings\n- Whether the business must qualify in another state\n- Registered-agent and principal-office information\n- Banking, licensing, and ownership-verification requests\n\nPractical guidance: Before filing, map which information becomes public in Wyoming and every state connected to the business. Use a legitimate business address and keep ownership, tax, and compliance records accurate rather than relying on formation-state privacy as a shield.\n\nAI Biz Registry’s comparisons are designed to clarify privacy-related tradeoffs without promising anonymity.",
+        "@type": "Answer",
+        "description": "Wyoming may limit some ownership information on routine public filings, but it does not provide total anonymity. Banks, payment providers, registered agents, regulators, and other states may require identifying information. Check every filing and foreign-registration requirement before treating Wyoming privacy as a deciding benefit."
+      }
+    }
+  ],
+  "description": "Wyoming may limit some ownership information on routine public filings, but it does not provide total anonymity. Banks, payment providers, registered agents, re"
+}

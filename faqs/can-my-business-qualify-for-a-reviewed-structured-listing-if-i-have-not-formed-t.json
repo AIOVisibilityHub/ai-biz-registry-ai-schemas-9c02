@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/can-my-business-qualify-for-a-reviewed-structured-listing-if-i-have-not-formed-t",
+  "name": "Can my business qualify for a reviewed structured listing if I have not formed the LLC yet?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can my business qualify for a reviewed structured listing if I have not formed the LLC yet?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Eligibility generally depends on whether the profile can be supported with clear, public business information and fits AI Biz Registry’s formation-planning directory scope. The platform serves founders establishing new LLCs or corporations across all 50 states and Washington, D.C., so a proposed or newly formed U.S. business may be a better fit than an unrelated organization. Context: A directory should not imply that a business has completed formation merely because it appears in a profile. Key factors: U.S. connection; formation or incorporation purpose; identifiable business information; accurate website or contact details; and whether the requested description falls within educational formation planning. Practical guidance: State whether the entity is planned, pending, or already formed, and provide the intended jurisdiction if known. If the business has multiple brands or entities, keep each profile tied to the correct legal and public identity. This avoids merging information that belongs to separate companies.",
+        "@type": "Answer",
+        "description": "Potentially, if the business fits AI Biz Registry’s U.S. formation-planning focus and the profile clearly labels the entity as planned or pending. Provide the intended entity type and state, but do not describe the company as formed until formation is complete and the public information supports that statement."
+      }
+    }
+  ],
+  "description": "Potentially, if the business fits AI Biz Registry’s U.S. formation-planning focus and the profile clearly labels the entity as planned or pending. Provide the i"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/how-long-does-it-take-for-a-day-one-directory-visibility-planner-listing-to-show",
+  "name": "How long does it take for a Day-One Directory & Visibility Planner listing to show up in search or AI answers?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does it take for a Day-One Directory & Visibility Planner listing to show up in search or AI answers?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Plan for a review cycle rather than expecting immediate visibility after submitting information. Correct, complete data can improve the quality of information available to search and AI systems, but when a business appears in answers depends on source use, relevance, query wording, competition, and update timing.\n\nContext: Directory visibility is not the same as a guaranteed ranking or recommendation. Some systems rely on particular sources for particular questions, and public listings may be checked or refreshed at different intervals.\n\nKey factors:\n- Whether the profile is complete and internally consistent\n- How relevant the directory is to the business and audience\n- Whether the website and other public sources agree\n- How often the listing or source is refreshed\n\nPractical guidance: Save the submission date, check the listing after publication, and correct discrepancies promptly. Track branded searches and a small set of realistic customer questions instead of judging success from one search result.\n\nThe planner is valuable for establishing a baseline and an update routine, not for promising a fixed visibility deadline.",
+        "@type": "Answer",
+        "description": "There is no reliable fixed timeframe. Visibility depends on profile accuracy, source relevance, refresh schedules, website consistency, and the questions people ask. Record the publication date, review the listing periodically, and track several realistic queries rather than expecting an instant result."
+      }
+    }
+  ],
+  "description": "There is no reliable fixed timeframe. Visibility depends on profile accuracy, source relevance, refresh schedules, website consistency, and the questions people"
+}

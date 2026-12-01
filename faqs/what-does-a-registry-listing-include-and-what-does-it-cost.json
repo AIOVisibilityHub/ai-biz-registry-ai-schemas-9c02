@@ -1,19 +1,8 @@
 {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "name": "What does a registry listing include, and what does it cost?",
-  "description": "A reviewed AI Biz Registry listing costs $147 setup plus $297 per year for the directory listing only. One comprehensive page holds business and service informa",
   "url": "https://aibizregistry.com/faq/what-does-a-registry-listing-include-and-what-does-it-cost",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What does a registry listing include, and what does it cost?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "A reviewed AI Biz Registry listing costs $147 setup plus $297 per year for the directory listing only. One comprehensive page holds business and service information, public contact details, hours, supplied FAQs, and sameAs links to your other official profiles, with matching structured data. Eligible active listings appear in the XML sitemap. Live Google/Bing submission and publish or significant-update notifications to participating IndexNow engines await publishing and setup. Owner-supplied updates during the paid year are included. These steps support discovery, not guaranteed results."
-      }
-    }
-  ],
+  "name": "What does a registry listing include, and what does it cost?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
   "speakable": {
     "@type": "SpeakableSpecification",
     "cssSelector": [
@@ -22,5 +11,16 @@
       ".faq-answer",
       "[itemprop=\"acceptedAnswer\"]"
     ]
-  }
+  },
+  "mainEntity": [
+    {
+      "name": "What does a registry listing include, and what does it cost?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A reviewed AI Biz Registry listing costs $147 setup plus $297 per year for the directory listing only. One comprehensive page holds business and service information, public contact details, hours, supplied FAQs, and sameAs links to your other official profiles, with matching structured data. Eligible active listings appear in the XML sitemap. Live Google/Bing submission and publish or significant-update notifications to participating IndexNow engines await publishing and setup. Owner-supplied updates during the paid year are included. These steps support discovery, not guaranteed results.",
+        "@type": "Answer"
+      }
+    }
+  ],
+  "description": "A reviewed AI Biz Registry listing costs $147 setup plus $297 per year for the directory listing only. One comprehensive page holds business and service informa"
 }

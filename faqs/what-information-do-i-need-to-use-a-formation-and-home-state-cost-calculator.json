@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/what-information-do-i-need-to-use-a-formation-and-home-state-cost-calculator",
+  "name": "What information do I need to use a formation and home-state cost calculator?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What information do I need to use a formation and home-state cost calculator?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The calculator needs enough information to distinguish a simple home-state formation from a two-state structure. Start with your entity type, home state, intended formation state, expected operating locations, and the period you want to compare. If you are unsure where the business operates, identify where you work, store goods, employ people, or maintain a regular business presence.\n\nKey factors:\n- LLC or corporation selection\n- Formation state and home state\n- First-year versus three- or five-year comparison\n- Registered-agent and optional service fees\n\nGather official fee information when a result could affect a major decision, because state charges can change and some totals contain separate required items. AI Biz Registry provides an educational planning comparison, not a substitute for confirming current state requirements.",
+        "@type": "Answer",
+        "description": "You generally need your entity type, home state, preferred formation state, operating locations, and comparison period. Include formation fees, foreign-registration charges, recurring reports or taxes, registered-agent costs, and any required first-year add-ons."
+      }
+    }
+  ],
+  "description": "You generally need your entity type, home state, preferred formation state, operating locations, and comparison period. Include formation fees, foreign-registra"
+}

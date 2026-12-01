@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/what-can-go-wrong-when-adding-schema-to-a-nationwide-business-directory-like-ai",
+  "name": "What can go wrong when adding schema to a nationwide business directory like AI Biz Registry?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What can go wrong when adding schema to a nationwide business directory like AI Biz Registry?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Do not mark up every directory entry as if AI Biz Registry were the listed company. First decide whether each page describes AI Biz Registry, a separate business, or general educational content. Google recommends defining each local business location as a LocalBusiness and using the most specific applicable type; the markup must represent the page’s actual subject.\n\nContext: A nationwide directory creates entity-identity risk because publisher details, listing details, and formation-planning content can easily become mixed. A profile for a business operating in one state should not inherit AI Biz Registry’s publisher name, address, logo, or coverage claims as its own facts.\n\nKey factors:\n- Who owns and controls the facts on the page.\n- Whether the listing is reviewed, claimed, or merely informational.\n- Whether an address is a real business location.\n- Whether the page has enough unique content to stand alone.\n\nPractical guidance: Use separate identifiers and graph relationships for the publisher and each listed entity. Keep a field-level review log, and remove markup when a listing is outdated, duplicated, or unsupported.\n\nHuman review is especially valuable for preventing cross-entity errors in AI Biz Registry’s directory.",
+        "@type": "Answer",
+        "description": "The main risk is mixing AI Biz Registry’s publisher information with facts about listed businesses. Use separate entity identifiers, mark up only what each page visibly describes, verify addresses and contacts, and remove outdated or unsupported data. A technically valid graph can still be factually wrong."
+      }
+    }
+  ],
+  "description": "The main risk is mixing AI Biz Registry’s publisher information with facts about listed businesses. Use separate entity identifiers, mark up only what each page"
+}

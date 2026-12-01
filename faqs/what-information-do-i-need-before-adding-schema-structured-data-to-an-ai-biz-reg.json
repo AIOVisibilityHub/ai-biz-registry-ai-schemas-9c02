@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/what-information-do-i-need-before-adding-schema-structured-data-to-an-ai-biz-reg",
+  "name": "What information do I need before adding schema structured data to an AI Biz Registry business profile?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What information do I need before adding schema structured data to an AI Biz Registry business profile?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Gather the exact business name, canonical website, approved description, publisher information, service categories, coverage area, contact details, and any directory listing fields that appear publicly. For AI Biz Registry, also identify which pages explain LLC and corporation formation planning, which compare Wyoming, Nevada, and Delaware, and which contain individual machine-readable directory profiles.\n\nContext: Structured data is strongest when it describes the same information users can see on the page. Google requires LocalBusiness markup to include specific information such as a business name and address for eligibility, while Organization markup has its own recommended identity and contact fields.\n\nKey factors:\n- Consistent spelling and capitalization of the organization name.\n- A single preferred URL for each entity.\n- Clear separation between educational content and directory entries.\n- Evidence for every address, phone number, logo, or social profile included.\n\nPractical guidance: Create a source-of-truth spreadsheet before implementation, mark each field as verified or unavailable, and omit unverified fields. Keep formation comparisons informational rather than encoding them as services unless the page visibly presents them that way.\n\nThis preparation reduces corrections after deployment and supports human review of directory data.",
+        "@type": "Answer",
+        "description": "Prepare the exact name, canonical URL, approved description, logo, publisher details, contact information, service or topic categories, and verified directory fields. Separate AI Biz Registry’s organization data from individual listings, and omit any property that is not supported by visible page content."
+      }
+    }
+  ],
+  "description": "Prepare the exact name, canonical URL, approved description, logo, publisher details, contact information, service or topic categories, and verified directory f"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/what-ai-risks-should-i-check-before-opening-my-new-business",
+  "name": "What AI risks should I check before opening my new business?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What AI risks should I check before opening my new business?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before launch, create a written inventory of every AI tool, the data it receives, who can access outputs, and how results are reviewed. Keep confidential customer, employee, and proprietary information out of tools that lack suitable controls, and require human review for material decisions or public claims. These steps belong beside formation tasks because AI use can affect contracts, privacy practices, security, and reputation.",
+        "@type": "Answer",
+        "description": "List every AI tool and the data it handles, set access rules, prohibit unapproved confidential-data uploads, verify vendor terms, and require human review for important decisions and public claims. Document ownership of generated work and keep a process for correcting inaccurate or harmful outputs."
+      }
+    }
+  ],
+  "description": "List every AI tool and the data it handles, set access rules, prohibit unapproved confidential-data uploads, verify vendor terms, and require human review for i"
+}

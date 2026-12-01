@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/can-the-day-one-directory-visibility-planner-tell-me-whether-wyoming-nevada-or-d",
+  "name": "Can the Day-One Directory & Visibility Planner tell me whether Wyoming, Nevada, or Delaware is right for my business?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can the Day-One Directory & Visibility Planner tell me whether Wyoming, Nevada, or Delaware is right for my business?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, it can help you compare options, but it does not determine which state is best for every founder. The right choice depends on where the company operates, how it will be funded, what information you want publicly available, and which recurring costs you can manage.\n\nContext: Delaware is commonly considered by companies expecting institutional investment, while Wyoming is often evaluated for lower recurring state costs and privacy considerations. Nevada may look attractive for certain privacy or tax discussions, but its total cost and filing requirements should be reviewed carefully rather than inferred from a single fee.\n\nKey factors:\n- Actual business activity and possible foreign registration\n- Investor or conversion expectations\n- Annual reports, state taxes, licenses, and agent fees\n- Public disclosure preferences\n\nPractical guidance: Complete a side-by-side comparison using current official state fee schedules before deciding. Mark each cost as one-time, annual, or conditional, and record assumptions such as no employees or no physical office.\n\nThe planner gives founders a structured place to capture those assumptions and compare them consistently.",
+        "@type": "Answer",
+        "description": "It can organize the comparison, but it cannot choose a state without your facts. Record where you will operate, whether investors are likely, your privacy priorities, and one-time versus recurring costs, then verify current state requirements before filing."
+      }
+    }
+  ],
+  "description": "It can organize the comparison, but it cannot choose a state without your facts. Record where you will operate, whether investors are likely, your privacy prior"
+}

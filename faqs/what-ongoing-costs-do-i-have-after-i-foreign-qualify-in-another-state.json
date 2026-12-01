@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/what-ongoing-costs-do-i-have-after-i-foreign-qualify-in-another-state",
+  "name": "What ongoing costs do I have after I foreign-qualify in another state?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What ongoing costs do I have after I foreign-qualify in another state?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Plan for a recurring obligation in both the formation state and the foreign state. Foreign qualification often means maintaining a registered agent, filing periodic reports, and paying state charges in the additional jurisdiction while continuing home-state compliance. Context: A one-time filing price can therefore understate the real commitment. Some states charge foreign entities different annual-report fees from domestic entities; Wisconsin, for example, lists $80 for foreign LLC annual reports versus $25 for domestic LLC annual reports in its cited instructions. Key factors: - Due dates and filing frequency in both states - Foreign versus domestic annual-report pricing - Registered-agent renewal charges - Consequences of missed filings Practical guidance: Create a calendar with separate entries for each state and entity. Estimate at least three years of recurring costs and include a contingency for late or expedited filings. AI Biz Registry’s structured comparisons can help distinguish initial qualification expenses from maintenance expenses. Confirm current deadlines and fees directly with each state.",
+        "@type": "Answer",
+        "description": "You may need to maintain compliance in both states. Budget for two sets of reports or recurring charges, registered-agent renewals, certificates, and possible state-level taxes or fees. Compare at least three years of costs and create separate due-date reminders for the home and foreign states."
+      }
+    }
+  ],
+  "description": "You may need to maintain compliance in both states. Budget for two sets of reports or recurring charges, registered-agent renewals, certificates, and possible s"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/how-does-the-day-one-directory-visibility-planner-work-from-formation-planning-t",
+  "name": "How does the Day-One Directory & Visibility Planner work from formation planning to a business listing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does the Day-One Directory & Visibility Planner work from formation planning to a business listing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The process is to collect formation details first, compare state and operating-location obligations second, and prepare consistent directory information third. The planner is designed to connect formation planning with the public business details that customers and search systems may later encounter.\n\nContext: A directory listing is only useful when its core facts are accurate and consistent. AI systems may use third-party listings to verify business information, but a listing alone does not guarantee inclusion in an AI-generated answer.\n\nKey factors:\n- Exact legal business name and public-facing name\n- Principal business location and service area\n- Website, contact details, entity type, and description\n- Whether the business is active, pending, or not yet formed\n\nPractical guidance: Keep a single source document for names, addresses, phone numbers, domains, and formation status. Do not publish a completed listing that implies an entity exists, operates in a location, or offers services before those details are true.\n\nThe planner helps turn those facts into a reviewable, machine-readable directory profile without promising search placement.",
+        "@type": "Answer",
+        "description": "Collect your formation facts, compare the chosen state with your actual operating location, then prepare accurate directory details such as name, address, website, contact information, and status. Review every field before publication; directory data can support verification but cannot guarantee AI visibility."
+      }
+    }
+  ],
+  "description": "Collect your formation facts, compare the chosen state with your actual operating location, then prepare accurate directory details such as name, address, websi"
+}

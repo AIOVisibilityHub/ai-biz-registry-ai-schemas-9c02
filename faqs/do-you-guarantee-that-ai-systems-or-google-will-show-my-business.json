@@ -1,19 +1,8 @@
 {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "name": "Do you guarantee that AI systems or Google will show my business?",
-  "description": "No. Sitemap inclusion and IndexNow notification support discovery; they cannot guarantee rankings, indexing, citations, AI inclusion, recommendations, leads, or",
   "url": "https://aibizregistry.com/faq/do-you-guarantee-that-ai-systems-or-google-will-show-my-business",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Do you guarantee that AI systems or Google will show my business?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. Sitemap inclusion and IndexNow notification support discovery; they cannot guarantee rankings, indexing, citations, AI inclusion, recommendations, leads, or income. Search engines and AI systems decide what to crawl, show, and cite. A listing is not required to appear in an AI answer."
-      }
-    }
-  ],
+  "name": "Do you guarantee that AI systems or Google will show my business?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
   "speakable": {
     "@type": "SpeakableSpecification",
     "cssSelector": [
@@ -22,5 +11,16 @@
       ".faq-answer",
       "[itemprop=\"acceptedAnswer\"]"
     ]
-  }
+  },
+  "mainEntity": [
+    {
+      "name": "Do you guarantee that AI systems or Google will show my business?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "No. Sitemap inclusion and IndexNow notification support discovery; they cannot guarantee rankings, indexing, citations, AI inclusion, recommendations, leads, or income. Search engines and AI systems decide what to crawl, show, and cite. A listing is not required to appear in an AI answer.",
+        "@type": "Answer"
+      }
+    }
+  ],
+  "description": "No. Sitemap inclusion and IndexNow notification support discovery; they cannot guarantee rankings, indexing, citations, AI inclusion, recommendations, leads, or"
 }

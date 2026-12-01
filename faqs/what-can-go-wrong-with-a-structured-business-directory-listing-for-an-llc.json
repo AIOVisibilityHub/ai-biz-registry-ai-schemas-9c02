@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/what-can-go-wrong-with-a-structured-business-directory-listing-for-an-llc",
+  "name": "What can go wrong with a structured business directory listing for an LLC?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What can go wrong with a structured business directory listing for an LLC?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The main risk is inaccurate or outdated public information being repeated in a structured format, not the format itself. A reviewed listing can reduce obvious inconsistencies, but it cannot replace checking state-specific fees, qualification requirements, tax treatment, privacy implications, or the company’s current operating facts. Context: Wyoming, Nevada, and Delaware may differ in filing costs, recurring charges, public disclosures, and practical fit, while operating in another state can create additional obligations. Key factors: formation versus operating state; recurring rather than one-time costs; outdated comparisons; duplicate entities; and overconfident privacy or tax claims. Practical guidance: Review every factual field before publication, record the date of important comparisons, and separate educational information from individualized advice. Recheck the profile after a name change, formation filing, relocation, or material service change. A clear correction process matters more than a polished initial entry.",
+        "@type": "Answer",
+        "description": "The biggest problems are incorrect identity details, outdated fees, duplicate entities, and statements that confuse planned formation with completed formation. Formation and operating states can also create different costs and obligations. Check every field, date important comparisons, avoid unsupported tax or privacy claims, and update the listing after material business changes."
+      }
+    }
+  ],
+  "description": "The biggest problems are incorrect identity details, outdated fees, duplicate entities, and statements that confuse planned formation with completed formation."
+}

@@ -1,0 +1,27 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "name": "What can go wrong when hiring an AI citation consultant for AI Biz Registry?",
+  "description": "Common risks include guaranteed-mention promises, thin or inaccurate content, inconsistent directory data, outdated state-fee comparisons, and reports that cele",
+  "url": "https://aibizregistry.com/faq/what-can-go-wrong-when-hiring-an-ai-citation-consultant-for-ai-biz-registry",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What can go wrong when hiring an AI citation consultant for AI Biz Registry?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AI citation work can fail when providers promise guaranteed mentions, publish unsupported claims, create inconsistent directory records, or report visibility without connecting it to useful founder actions. For AI Biz Registry, another risk is presenting changing state fees or tax and privacy considerations as universal facts without clear dates, scope, or qualification. Key factors include: - unverifiable guarantees or pay-for-result promises - bulk pages with little original value - inconsistent names, descriptions, or directory fields - no plan for reviewing fee and state information - reporting that omits qualified visits and inquiries Practical guidance: require sample reporting, change logs, source-review procedures, and clear responsibility for implementation. Keep an internal approval step for educational content and comparisons before publication. If a provider cannot explain which prompts will be tested, what evidence supports the recommendations, and how inaccurate outputs will be corrected, pause before signing. A narrowly scoped pilot is safer than an indefinite retainer with vague deliverables.",
+        "description": "Common risks include guaranteed-mention promises, thin or inaccurate content, inconsistent directory data, outdated state-fee comparisons, and reports that celebrate visibility without showing useful founder activity. Protect AI Biz Registry with fixed prompts, source-review procedures, approval rights, change logs, and a written scope with measurable deliverables."
+      }
+    }
+  ],
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  }
+}

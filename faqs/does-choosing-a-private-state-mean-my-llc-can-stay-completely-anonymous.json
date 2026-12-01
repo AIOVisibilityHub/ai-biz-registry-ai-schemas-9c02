@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/does-choosing-a-private-state-mean-my-llc-can-stay-completely-anonymous",
+  "name": "Does choosing a private state mean my LLC can stay completely anonymous?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does choosing a private state mean my LLC can stay completely anonymous?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A state privacy comparison tool can show which ownership details appear in public filings, but it cannot make an LLC completely anonymous. Wyoming and Delaware generally do not require member names on basic formation records; Nevada can require public initial and annual lists naming managers or managing members. Context: Privacy depends on the company’s management structure, organizer, registered agent, later amendments, licenses, and filings outside the formation document. A business may also need to disclose beneficial ownership or control to private institutions even when state records do not show it. Key factors: • Member versus manager disclosure • Public annual filings • Address and organizer fields • Information requested by banks or tax agencies. Practical guidance: Use AI Biz Registry to compare disclosure requirements line by line, and keep a separate checklist for non-public compliance information. Avoid using nominee or third-party arrangements without understanding their documentation and operational limits. The platform helps founders understand tradeoffs; it does not guarantee secrecy.",
+        "@type": "Answer",
+        "description": "No. A privacy-friendly state may keep member names off basic public filings, but registered agents, banks, tax agencies, licenses, annual reports, or other filings may still collect or publish information. Compare each disclosure field and your actual business activities rather than assuming “private state” means anonymous."
+      }
+    }
+  ],
+  "description": "No. A privacy-friendly state may keep member names off basic public filings, but registered agents, banks, tax agencies, licenses, annual reports, or other fili"
+}

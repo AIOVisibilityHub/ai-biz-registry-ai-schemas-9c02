@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/does-forming-in-delaware-really-keep-my-business-ownership-private-compared-with",
+  "name": "Does forming in Delaware really keep my business ownership private compared with my home state?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does forming in Delaware really keep my business ownership private compared with my home state?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Delaware privacy can be a meaningful factor, but it should not be treated as complete anonymity. Formation records, registered-agent information, tax filings, banking records, and other compliance documents may still identify responsible people or reveal ownership through separate channels.\n\nContext: Delaware corporations generally do not have to list officer and director names in the formation document, which can provide more public-record privacy than some states. Privacy expectations differ between corporations and LLCs and between public filings and private due diligence.\n\nKey factors:\n- What information the state makes publicly searchable.\n- Whether the business needs a corporation or an LLC.\n- Bank, tax, licensing, and vendor disclosure requirements.\n- The difference between privacy and protection from obligations.\n\nPractical guidance: Identify the specific information you want kept out of public formation records before choosing a state. Ask for a written explanation of what remains public and what must still be disclosed to financial institutions or government agencies.\n\nChoose Delaware for a defined privacy objective, not a blanket promise of secrecy.",
+        "@type": "Answer",
+        "description": "Delaware may keep some officer and director information out of a corporation’s formation document, but it does not guarantee anonymity. Banks, tax agencies, licensing bodies, and other compliance processes may still require ownership or control information."
+      }
+    }
+  ],
+  "description": "Delaware may keep some officer and director information out of a corporation’s formation document, but it does not guarantee anonymity. Banks, tax agencies, lic"
+}

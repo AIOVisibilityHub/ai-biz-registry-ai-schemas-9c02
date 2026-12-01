@@ -1,19 +1,8 @@
 {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "name": "If I form in Wyoming, Nevada, or Delaware, do I still have to register in my home state?",
-  "description": "Often, yes. If you operate in another state, its doing-business rules may require foreign registration there and both initial and ongoing home-state fees, on to",
   "url": "https://aibizregistry.com/faq/if-i-form-in-wyoming-nevada-or-delaware-do-i-still-have-to-register-in-my-home-s",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "If I form in Wyoming, Nevada, or Delaware, do I still have to register in my home state?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Often, yes. If you operate in another state, its doing-business rules may require foreign registration there and both initial and ongoing home-state fees, on top of your formation-state obligations. Each state defines doing business differently. Our guides cannot decide whether your particular business must register; check the official rules and speak with a licensed business attorney or CPA. Narrow exceptions are not a filing-avoidance strategy."
-      }
-    }
-  ],
+  "name": "If I form in Wyoming, Nevada, or Delaware, do I still have to register in my home state?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
   "speakable": {
     "@type": "SpeakableSpecification",
     "cssSelector": [
@@ -22,5 +11,16 @@
       ".faq-answer",
       "[itemprop=\"acceptedAnswer\"]"
     ]
-  }
+  },
+  "mainEntity": [
+    {
+      "name": "If I form in Wyoming, Nevada, or Delaware, do I still have to register in my home state?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Often, yes. If you operate in another state, its doing-business rules may require foreign registration there and both initial and ongoing home-state fees, on top of your formation-state obligations. Each state defines doing business differently. Our guides cannot decide whether your particular business must register; check the official rules and speak with a licensed business attorney or CPA. Narrow exceptions are not a filing-avoidance strategy.",
+        "@type": "Answer"
+      }
+    }
+  ],
+  "description": "Often, yes. If you operate in another state, its doing-business rules may require foreign registration there and both initial and ongoing home-state fees, on to"
 }

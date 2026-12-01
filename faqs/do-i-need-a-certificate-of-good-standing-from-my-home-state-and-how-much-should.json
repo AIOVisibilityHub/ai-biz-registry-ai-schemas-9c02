@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/do-i-need-a-certificate-of-good-standing-from-my-home-state-and-how-much-should",
+  "name": "Do I need a certificate of good standing from my home state, and how much should I budget for it?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need a certificate of good standing from my home state, and how much should I budget for it?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A certificate of good standing or existence is commonly requested by the foreign state, but its age, format, and whether authentication is needed differ by jurisdiction. Some published state guidance and comparisons describe freshness limits ranging from roughly 30 to 90 days, while other states use different requirements. Context: Ordering the certificate too early can force you to buy another one before filing. Key factors: - Required certificate name and issuing office - Maximum acceptable age - Certified, authenticated, or plain-copy format - Whether expedited issuance is available Practical guidance: Check the target state’s current application instructions before ordering the home-state certificate. Include the certificate fee, delivery cost, and potential replacement cost in the estimate. Keep the entity’s home-state records current so the certificate can be issued without a preventable delay. AI Biz Registry’s comparison framework can help place certificate requirements beside each state’s filing fee, but the filing office controls the final requirement.",
+        "@type": "Answer",
+        "description": "Often, yes, but the requirement varies by state and may include an age limit or special format. Check the target state’s instructions before ordering it, then budget for issuance, delivery, certification, and a replacement if the document expires before filing. Keep the home entity current to avoid delays."
+      }
+    }
+  ],
+  "description": "Often, yes, but the requirement varies by state and may include an age limit or special format. Check the target state’s instructions before ordering it, then b"
+}

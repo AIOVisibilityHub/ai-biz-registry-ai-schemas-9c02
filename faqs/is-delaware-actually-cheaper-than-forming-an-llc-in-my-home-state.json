@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/is-delaware-actually-cheaper-than-forming-an-llc-in-my-home-state",
+  "name": "Is Delaware actually cheaper than forming an LLC in my home state?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is Delaware actually cheaper than forming an LLC in my home state?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A Delaware entity can cost more overall when the business is run elsewhere because the owner may pay Delaware obligations plus home-state registration, agent, tax, and reporting costs. The initial formation fee is only one part of the comparison.\n\nContext: Delaware’s published fee schedule lists a domestic LLC formation fee and a separate foreign-registration fee, while other recurring obligations may apply depending on entity type. A Delaware LLC operating elsewhere may also face the home state’s own annual obligations.\n\nKey factors:\n- Domestic formation fee in the chosen state.\n- Delaware annual tax or franchise obligations.\n- Home-state foreign qualification and annual fees.\n- One or two registered-agent arrangements.\n\nPractical guidance: Build a three-year worksheet with formation, qualification, registered-agent, annual-report, franchise-tax, and withdrawal costs. AI Biz Registry is designed to surface side-by-side foreign-qualification fee comparisons rather than relying on a single advertised filing price.\n\nA low entry fee does not necessarily mean a low total cost.",
+        "@type": "Answer",
+        "description": "Not necessarily. If the business operates outside Delaware, the owner may pay Delaware fees and recurring obligations while also paying for home-state qualification, registered-agent service, and annual filings. Compare the total cost over several years instead of comparing only the formation fee."
+      }
+    }
+  ],
+  "description": "Not necessarily. If the business operates outside Delaware, the owner may pay Delaware fees and recurring obligations while also paying for home-state qualifica"
+}

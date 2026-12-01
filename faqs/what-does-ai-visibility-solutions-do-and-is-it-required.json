@@ -1,19 +1,8 @@
 {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "name": "What does AI Visibility Solutions do, and is it required?",
-  "description": "AI Visibility Solutions offers separate citation and digital-footprint work as a next step after a listing, usually after a website or while building it, for ad",
   "url": "https://aibizregistry.com/faq/what-does-ai-visibility-solutions-do-and-is-it-required",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What does AI Visibility Solutions do, and is it required?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "AI Visibility Solutions offers separate citation and digital-footprint work as a next step after a listing, usually after a website or while building it, for additional citations and distribution. It is optional and not included in the registry listing fee. Review the scope and current pricing at aiovisibility.com. No assistant is promised to cite your business."
-      }
-    }
-  ],
+  "name": "What does AI Visibility Solutions do, and is it required?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
   "speakable": {
     "@type": "SpeakableSpecification",
     "cssSelector": [
@@ -22,5 +11,16 @@
       ".faq-answer",
       "[itemprop=\"acceptedAnswer\"]"
     ]
-  }
+  },
+  "mainEntity": [
+    {
+      "name": "What does AI Visibility Solutions do, and is it required?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "AI Visibility Solutions offers separate citation and digital-footprint work as a next step after a listing, usually after a website or while building it, for additional citations and distribution. It is optional and not included in the registry listing fee. Review the scope and current pricing at aiovisibility.com. No assistant is promised to cite your business.",
+        "@type": "Answer"
+      }
+    }
+  ],
+  "description": "AI Visibility Solutions offers separate citation and digital-footprint work as a next step after a listing, usually after a website or while building it, for ad"
 }

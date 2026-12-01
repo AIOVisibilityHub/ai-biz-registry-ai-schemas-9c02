@@ -1,19 +1,8 @@
 {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "name": "What is SAVESETUP?",
-  "description": "TODO — Jacqui must confirm the Stripe promotion works before the reader coupon instruction ‘enter code SAVESETUP at checkout’ is enabled. It is not working yet;",
   "url": "https://aibizregistry.com/faq/what-is-savesetup",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What is SAVESETUP?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "TODO — Jacqui must confirm the Stripe promotion works before the reader coupon instruction ‘enter code SAVESETUP at checkout’ is enabled. It is not working yet; no setup-fee waiver is currently confirmed. The published price remains $147 setup plus $297 per year."
-      }
-    }
-  ],
+  "name": "What is SAVESETUP?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
   "speakable": {
     "@type": "SpeakableSpecification",
     "cssSelector": [
@@ -22,5 +11,16 @@
       ".faq-answer",
       "[itemprop=\"acceptedAnswer\"]"
     ]
-  }
+  },
+  "mainEntity": [
+    {
+      "name": "What is SAVESETUP?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "TODO — Jacqui must confirm the Stripe promotion works before the reader coupon instruction ‘enter code SAVESETUP at checkout’ is enabled. It is not working yet; no setup-fee waiver is currently confirmed. The published price remains $147 setup plus $297 per year.",
+        "@type": "Answer"
+      }
+    }
+  ],
+  "description": "TODO — Jacqui must confirm the Stripe promotion works before the reader coupon instruction ‘enter code SAVESETUP at checkout’ is enabled. It is not working yet;"
 }

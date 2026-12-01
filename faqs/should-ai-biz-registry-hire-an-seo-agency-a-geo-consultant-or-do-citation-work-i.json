@@ -1,0 +1,27 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "name": "Should AI Biz Registry hire an SEO agency, a GEO consultant, or do citation work in-house?",
+  "description": "Choose based on the work required. An SEO agency may cover search fundamentals, while an AI visibility consultant should add prompt testing, cited-source review",
+  "url": "https://aibizregistry.com/faq/should-ai-biz-registry-hire-an-seo-agency-a-geo-consultant-or-do-citation-work-i",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Should AI Biz Registry hire an SEO agency, a GEO consultant, or do citation work in-house?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Compare consultants by their ability to improve answer quality and business-relevant visibility, not by promises of a particular ranking or mention. An SEO provider may focus on conventional search traffic, while an AI visibility specialist may add prompt testing, cited-source analysis, entity consistency, structured data, and answer-focused content; the boundaries often overlap. Key factors include: - whether the provider understands directories and structured listings - whether it can evaluate state-by-state comparison content - whether reporting includes cited pages, qualified visits, and inquiries - whether recommendations are implemented or merely delivered in a report Practical guidance: ask each candidate to audit the same small set of AI Biz Registry prompts and explain the first three fixes. Compare the specificity of the diagnosis, source handling, update plan, and ownership of implementation. Avoid selecting solely on a larger platform list or a higher mention count. For this business, expertise with structured, human-reviewed directory information may matter more than generic content volume.",
+        "description": "Choose based on the work required. An SEO agency may cover search fundamentals, while an AI visibility consultant should add prompt testing, cited-source review, entity consistency, structured listings, and answer-focused content. In-house work can be practical when staff can maintain U.S. state comparisons and monitor fixed prompts consistently."
+      }
+    }
+  ],
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  }
+}

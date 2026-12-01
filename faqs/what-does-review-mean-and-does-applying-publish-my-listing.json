@@ -1,19 +1,8 @@
 {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "name": "What does review mean, and does applying publish my listing?",
-  "description": "A person reviews every profile before it goes live, checks the supplied business facts and links, and checks that the visible information matches the structured",
   "url": "https://aibizregistry.com/faq/what-does-review-mean-and-does-applying-publish-my-listing",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What does review mean, and does applying publish my listing?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "A person reviews every profile before it goes live, checks the supplied business facts and links, and checks that the visible information matches the structured data. Jacqui may contact you for missing details or corrections. Applying saves your details privately for review; it does not publish a listing, charge a payment, or guarantee inclusion. Review contacts are separate from public listing contacts, and street or postal addresses require explicit owner consent before publication."
-      }
-    }
-  ],
+  "name": "What does review mean, and does applying publish my listing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
   "speakable": {
     "@type": "SpeakableSpecification",
     "cssSelector": [
@@ -22,5 +11,16 @@
       ".faq-answer",
       "[itemprop=\"acceptedAnswer\"]"
     ]
-  }
+  },
+  "mainEntity": [
+    {
+      "name": "What does review mean, and does applying publish my listing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A person reviews every profile before it goes live, checks the supplied business facts and links, and checks that the visible information matches the structured data. Jacqui may contact you for missing details or corrections. Applying saves your details privately for review; it does not publish a listing, charge a payment, or guarantee inclusion. Review contacts are separate from public listing contacts, and street or postal addresses require explicit owner consent before publication.",
+        "@type": "Answer"
+      }
+    }
+  ],
+  "description": "A person reviews every profile before it goes live, checks the supplied business facts and links, and checks that the visible information matches the structured"
 }

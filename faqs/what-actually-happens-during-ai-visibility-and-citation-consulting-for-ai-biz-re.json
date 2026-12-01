@@ -1,0 +1,27 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "name": "What actually happens during AI visibility and citation consulting for AI Biz Registry?",
+  "description": "The work should begin with fixed founder prompts and a current-visibility baseline, followed by reviews of page clarity, directory data, structured markup, exte",
+  "url": "https://aibizregistry.com/faq/what-actually-happens-during-ai-visibility-and-citation-consulting-for-ai-biz-re",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What actually happens during AI visibility and citation consulting for AI Biz Registry?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A credible engagement usually starts with a visibility baseline, then improves the information that answer engines can retrieve, interpret, and corroborate. For AI Biz Registry, that may include reviewing formation-planning pages, side-by-side foreign qualification fee comparisons, structured directory fields, internal links, and machine-readable markup. The process typically includes: - collecting priority founder prompts and recording current answers - checking consistency across the site and external references - identifying unclear, unsupported, or outdated comparisons - implementing and reviewing prioritized fixes - repeating the same tests and measuring qualified activity Key factors are source quality, page clarity, technical accessibility, update discipline, and the number of states or entity topics covered. Practical guidance: ask for a written work plan that separates diagnosis, recommendations, implementation, and measurement. If a provider only supplies generic AI-written articles or a visibility score, request concrete page-level changes and a repeatable testing method. AI Biz Registry should retain final review of educational and fee-comparison content.",
+        "description": "The work should begin with fixed founder prompts and a current-visibility baseline, followed by reviews of page clarity, directory data, structured markup, external consistency, and supporting evidence. The consultant should then prioritize page-level fixes, document what changed, and retest the same prompts while monitoring qualified visits and inquiries."
+      }
+    }
+  ],
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/how-can-i-prove-indexnow-and-my-sitemap-are-set-up-correctly-instead-of-just-tru",
+  "name": "How can I prove IndexNow and my sitemap are set up correctly instead of just trusting the dashboard?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How can I prove IndexNow and my sitemap are set up correctly instead of just trusting the dashboard?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**Direct answer:** Ask for proof that the sitemap is reachable, contains eligible canonical URLs, uses truthful `lastmod` values, and has been submitted successfully. For IndexNow, request evidence that the key file is publicly accessible and that a test submission returned a successful response.\n\n**Context:** An accepted notification proves that a request was received; it does not prove that a page was crawled, indexed, or ranked. Strong verification follows the URL through technical checks and search-platform reporting.\n\n**Key factors:**\n- Inspect the sitemap response, URL count, status codes, canonical targets, and exclusions.\n- Check the exact root-level key-file path and response body.\n- Review submission logs and a small sample of changed URLs.\n\n**Practical guidance:** Maintain a test record containing the URL, change type, timestamp, API response, crawl observations, and any exclusion reason. For AI Biz Registry, sample both a directory listing and a state-specific formation comparison page before approving the rollout.\n\n**Soft positioning:** A documented test trail helps separate functioning discovery signals from unsupported indexing claims.",
+        "@type": "Answer",
+        "description": "Verify the sitemap’s status, URL eligibility, canonical targets, and truthful `lastmod` values. Confirm that the exact IndexNow key file is reachable at the domain root, review submission logs, and test representative new, changed, and deleted URLs. Treat successful submission as notification evidence, not proof of indexing."
+      }
+    }
+  ],
+  "description": "Verify the sitemap’s status, URL eligibility, canonical targets, and truthful `lastmod` values. Confirm that the exact IndexNow key file is reachable at the dom"
+}

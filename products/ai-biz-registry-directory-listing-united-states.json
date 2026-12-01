@@ -1,21 +1,21 @@
 {
-  "@context": "https://schema.org",
-  "@type": "Product",
-  "name": "AI Biz Registry Directory Listing",
-  "description": "A human-reviewed single-page directory listing holding core business facts, contact details, supplied FAQs, and sameAs links with matching schema structured data for AI discovery and organic search.",
-  "brand": {
-    "@type": "Organization",
-    "name": "AI Biz Registry"
-  },
   "url": "https://www.aibizregistry.com/get-listed",
+  "name": "AI Biz Registry Directory Listing",
+  "@type": "Product",
+  "brand": {
+    "name": "AI Biz Registry",
+    "@type": "Organization"
+  },
   "offers": {
     "@type": "Offer",
     "price": "$147 setup + $297/year",
-    "priceCurrency": "USD",
-    "availability": "https://schema.org/InStock",
     "areaServed": {
-      "@type": "Country",
-      "name": "United States"
-    }
-  }
+      "name": "United States",
+      "@type": "Country"
+    },
+    "availability": "https://schema.org/InStock",
+    "priceCurrency": "USD"
+  },
+  "@context": "https://schema.org",
+  "description": "A human-reviewed single-page directory listing holding core business facts, contact details, supplied FAQs, and sameAs links with matching schema structured data for AI discovery and organic search."
 }

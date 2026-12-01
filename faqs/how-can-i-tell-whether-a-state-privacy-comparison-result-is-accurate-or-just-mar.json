@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/how-can-i-tell-whether-a-state-privacy-comparison-result-is-accurate-or-just-mar",
+  "name": "How can I tell whether a state privacy comparison result is accurate or just marketing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How can I tell whether a state privacy comparison result is accurate or just marketing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A tool result may be incomplete if it only compares the Articles of Organization or Certificate of Formation. Review annual reports, initial lists, business-license filings, amendments, registered-agent records, and any foreign-qualification documents as well. Context: “No member names on the formation document” does not mean no names will ever appear in a state database. Nevada is a clear example where initial and annual lists can disclose managers or managing members, while Wyoming and Delaware generally provide more limited ownership disclosure in basic records. Key factors: • Which document is being compared • Whether the record is searchable online • Whether management names are required later • Whether addresses are displayed. Practical guidance: In AI Biz Registry, treat each privacy field as evidence to verify against the relevant state filing instructions. Save the document name and filing stage supporting your conclusion so a future amendment or annual filing does not surprise you. This creates a more reliable record than relying on a single privacy label.",
+        "@type": "Answer",
+        "description": "Check the underlying filing documents, not just a “private” rating. Confirm whether member or manager names appear on formation documents, initial lists, annual reports, amendments, licenses, and foreign-qualification filings. A strong comparison identifies the exact document and disclosure field supporting each conclusion."
+      }
+    }
+  ],
+  "description": "Check the underlying filing documents, not just a “private” rating. Confirm whether member or manager names appear on formation documents, initial lists, annual"
+}

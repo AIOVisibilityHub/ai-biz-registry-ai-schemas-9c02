@@ -1,0 +1,27 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "name": "What proof does AI Biz Registry need before AI systems will cite it?",
+  "description": "Build evidence around accurate first-party pages, dated and transparent fee comparisons, human-reviewed directory records, consistent structured fields, and rep",
+  "url": "https://aibizregistry.com/faq/what-proof-does-ai-biz-registry-need-before-ai-systems-will-cite-it",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What proof does AI Biz Registry need before AI systems will cite it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Useful evidence includes consistent first-party information, transparent comparison methodology, accurate fee data, human-reviewed directory records, and third-party references that independently reinforce what AI Biz Registry says. A citation alone is not proof of quality if the cited page is unclear, outdated, or disconnected from the claim. Key factors include: - whether each fee comparison shows its date and scope - whether formation-planning explanations distinguish education from individualized advice - whether directory entries use stable, consistent fields - whether important claims are supported by reputable public sources Practical guidance: create a claim inventory for state comparisons, privacy considerations, tax-related explanations, and foreign qualification fees. Record the page, supporting evidence, last review date, and owner responsible for updates. Ask a consultant to flag unsupported or ambiguous claims rather than merely adding more text. This evidence-first approach helps AI Biz Registry earn useful references while reducing the chance that answer engines repeat incomplete information.",
+        "description": "Build evidence around accurate first-party pages, dated and transparent fee comparisons, human-reviewed directory records, consistent structured fields, and reputable independent references. Keep a claim inventory showing each important statement, its supporting source, review date, and responsible owner so outdated formation information can be corrected promptly."
+      }
+    }
+  ],
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  }
+}

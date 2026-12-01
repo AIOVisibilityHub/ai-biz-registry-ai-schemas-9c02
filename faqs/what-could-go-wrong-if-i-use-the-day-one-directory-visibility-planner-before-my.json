@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/what-could-go-wrong-if-i-use-the-day-one-directory-visibility-planner-before-my",
+  "name": "What could go wrong if I use the Day-One Directory & Visibility Planner before my LLC is fully set up?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What could go wrong if I use the Day-One Directory & Visibility Planner before my LLC is fully set up?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The main risk is publishing information that is inaccurate, premature, incomplete, or inconsistent with the company’s actual operations. A directory listing should not be treated as a substitute for formation filings, tax analysis, registered-agent service, or confirmation of obligations in the state where you work.\n\nContext: Choosing a state only for perceived privacy or low cost can create extra administrative work if the business must also register elsewhere. Public directory information can also expose an outdated address, wrong contact, or service claim until it is corrected.\n\nKey factors:\n- Whether the business truly operates in the selected formation state\n- Whether foreign registration may be required elsewhere\n- Which details are public and whether they should be published\n- How corrections, updates, or removal requests are handled\n\nPractical guidance: Use neutral, accurate descriptions and avoid claiming approval, licensing, availability, or locations that have not been confirmed. Recheck the profile after major changes such as a new address, name, domain, or service area.\n\nThe planner helps identify these exposure points before publication, but the founder remains responsible for confirming business facts.",
+        "@type": "Answer",
+        "description": "You could publish a misleading status, wrong address, unsupported service claim, or inconsistent business name. Treat the planner as an educational planning and directory tool—not a replacement for formation filings or checking obligations where you actually operate—and update the profile as facts change."
+      }
+    }
+  ],
+  "description": "You could publish a misleading status, wrong address, unsupported service claim, or inconsistent business name. Treat the planner as an educational planning and"
+}

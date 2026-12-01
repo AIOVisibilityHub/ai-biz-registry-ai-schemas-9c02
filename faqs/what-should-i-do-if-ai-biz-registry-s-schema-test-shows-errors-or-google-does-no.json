@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/what-should-i-do-if-ai-biz-registry-s-schema-test-shows-errors-or-google-does-no",
+  "name": "What should I do if AI Biz Registry’s schema test shows errors or Google does not recognize the profile?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do if AI Biz Registry’s schema test shows errors or Google does not recognize the profile?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Fix the underlying page and data before changing the markup. Check that the name, URL, description, publisher relationship, address, contact details, and listing attributes agree with visible content; then run the affected page through Google’s Rich Results Test and correct critical errors.\n\nContext: A warning may be optional, while an error or guideline problem can affect eligibility. For AI Biz Registry, recurring errors across many profiles usually indicate a template or source-data issue rather than a one-page defect.\n\nKey factors:\n- Whether the issue is an error, warning, or guideline concern.\n- Whether the property is required for the selected type.\n- Whether the page represents AI Biz Registry or another business.\n- Whether stale directory data is being generated automatically.\n\nPractical guidance: Pause broad deployment if the same defect appears across templates, correct the source field, and retest representative pages. Keep a change log and check that removing a property does not leave contradictory visible content.\n\nA repeatable QA checklist helps AI Biz Registry resolve defects without guessing.",
+        "@type": "Answer",
+        "description": "Identify whether the message is a critical error, warning, or guideline issue. Compare the markup with visible page content, correct the source data or template, retest representative pages, and monitor after release. If the same issue affects many profiles, fix the shared template before publishing more listings."
+      }
+    }
+  ],
+  "description": "Identify whether the message is a critical error, warning, or guideline issue. Compare the markup with visible page content, correct the source data or template"
+}

@@ -1,24 +1,24 @@
 {
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "AI Visibility & Citation Consulting",
-  "serviceType": "AI Visibility & Citation Consulting",
-  "provider": {
-    "@type": "WebSite",
-    "name": "AI Biz Registry",
-    "url": "https://aibizregistry.com",
-    "telephone": "(949) 826-7023"
-  },
   "url": "https://aibizregistry.com",
-  "telephone": "(949) 826-7023",
+  "name": "AI Visibility & Citation Consulting",
+  "@type": "WebSite",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "United States"
   },
+  "@context": "https://schema.org",
+  "provider": {
+    "url": "https://aibizregistry.com",
+    "name": "AI Biz Registry",
+    "@type": "WebSite",
+    "telephone": "(949) 826-7023"
+  },
+  "telephone": "(949) 826-7023",
   "areaServed": [
     {
-      "@type": "Country",
-      "name": "United States"
+      "name": "United States",
+      "@type": "Country"
     }
-  ]
+  ],
+  "serviceType": "AI Visibility & Citation Consulting"
 }

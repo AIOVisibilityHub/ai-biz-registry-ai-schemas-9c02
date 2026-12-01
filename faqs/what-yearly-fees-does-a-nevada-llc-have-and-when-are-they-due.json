@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/what-yearly-fees-does-a-nevada-llc-have-and-when-are-they-due",
+  "name": "What yearly fees does a Nevada LLC have, and when are they due?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What yearly fees does a Nevada LLC have, and when are they due?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Plan for a recurring Nevada LLC obligation rather than treating formation as a one-time payment. Current fee guidance identifies a $150 annual list fee and a $200 State Business License renewal, generally paid together for $350 each year. Key factors include: - The renewal is tied to the entity’s anniversary month. - The filing reports current managers or managing members. - A single-member LLC is still subject to the annual list and license requirement. - Missing a filing can create administrative problems and extra costs. Record the anniversary month immediately after formation and verify the renewal details before submitting. Also track federal filings, local licenses, payroll registrations, and obligations in other states separately.",
+        "@type": "Answer",
+        "description": "A Nevada LLC commonly pays $150 for its annual list and $200 to renew its State Business License, or $350 total. The renewal is generally due by the end of the entity’s anniversary month, so record that month when the company is formed."
+      }
+    }
+  ],
+  "description": "A Nevada LLC commonly pays $150 for its annual list and $200 to renew its State Business License, or $350 total. The renewal is generally due by the end of the"
+}

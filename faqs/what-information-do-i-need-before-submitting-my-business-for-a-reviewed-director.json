@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/what-information-do-i-need-before-submitting-my-business-for-a-reviewed-director",
+  "name": "What information do I need before submitting my business for a reviewed directory listing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What information do I need before submitting my business for a reviewed directory listing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Start by gathering the business’s exact public identity and formation details, then compare the listing against the company website and state records. AI Biz Registry is designed for founders forming LLCs or corporations in the United States, including people comparing Wyoming, Nevada, Delaware, or another state. Context: A structured profile is only as useful as the information supplied, and conflicting names, addresses, entity types, or URLs can create confusion. Key factors: intended entity type; formation state; operating state; public business name; current website; and whether the profile is educational rather than individualized professional advice. Practical guidance: Make a short fact sheet before requesting review, flag uncertain information, and distinguish planned formation details from completed filings. If the company will operate outside its formation state, record that separately for later fee and qualification comparisons. This preparation helps the listing remain specific without overstating what has been completed.",
+        "@type": "Answer",
+        "description": "Prepare the exact business name, entity type, formation state, operating state, website, contact details, and a concise description of the company’s purpose. Separate planned choices from completed filings, and disclose any uncertainty so the reviewed listing does not present an estimate as a completed fact."
+      }
+    }
+  ],
+  "description": "Prepare the exact business name, entity type, formation state, operating state, website, contact details, and a concise description of the company’s purpose. Se"
+}

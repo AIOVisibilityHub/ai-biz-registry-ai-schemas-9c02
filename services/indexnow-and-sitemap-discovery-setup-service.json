@@ -1,24 +1,24 @@
 {
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "IndexNow and Sitemap Discovery Setup",
-  "serviceType": "IndexNow and Sitemap Discovery Setup",
-  "provider": {
-    "@type": "WebSite",
-    "name": "AI Biz Registry",
-    "url": "https://aibizregistry.com",
-    "telephone": "(949) 826-7023"
-  },
   "url": "https://aibizregistry.com",
-  "telephone": "(949) 826-7023",
+  "name": "IndexNow and Sitemap Discovery Setup",
+  "@type": "WebSite",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "United States"
   },
+  "@context": "https://schema.org",
+  "provider": {
+    "url": "https://aibizregistry.com",
+    "name": "AI Biz Registry",
+    "@type": "WebSite",
+    "telephone": "(949) 826-7023"
+  },
+  "telephone": "(949) 826-7023",
   "areaServed": [
     {
-      "@type": "Country",
-      "name": "United States"
+      "name": "United States",
+      "@type": "Country"
     }
-  ]
+  ],
+  "serviceType": "IndexNow and Sitemap Discovery Setup"
 }

@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/what-information-or-proof-do-i-need-before-using-the-day-one-directory-visibilit",
+  "name": "What information or proof do I need before using the Day-One Directory & Visibility Planner?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What information or proof do I need before using the Day-One Directory & Visibility Planner?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Prepare verified facts, not just promotional wording. The strongest starting evidence includes your formation documents or filing status, official business name, operating address, website, contact details, service description, and any assumptions used in the state comparison.\n\nContext: A directory cannot make an unformed or inactive business appear established. Details that conflict across the website, state records, and public listings can create uncertainty for customers and automated systems.\n\nKey factors:\n- Whether the entity is filed, pending, or still being evaluated\n- Exact spelling and punctuation of the business name\n- Address, phone, domain, and contact consistency\n- Clear distinction between planned and currently available services\n\nPractical guidance: Keep copies of filings, confirmations, and approved public descriptions. Have one person review every field against those records before publication, especially if a virtual address, alternate brand name, or future launch date is involved.\n\nThe planner’s structured profile format makes these checks easier to complete before information becomes public.",
+        "@type": "Answer",
+        "description": "Gather your official or pending business name, filing status, operating address, website, contact details, service description, and state-comparison assumptions. Check each item against filing records and your website, and clearly label planned services so the listing does not overstate your current business."
+      }
+    }
+  ],
+  "description": "Gather your official or pending business name, filing status, operating address, website, contact details, service description, and state-comparison assumptions"
+}

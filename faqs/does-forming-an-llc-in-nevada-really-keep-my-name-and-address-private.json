@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/does-forming-an-llc-in-nevada-really-keep-my-name-and-address-private",
+  "name": "Does forming an LLC in Nevada really keep my name and address private?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does forming an LLC in Nevada really keep my name and address private?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Nevada privacy is limited and should not be treated as complete owner anonymity. Public filings can identify managers, managing members, officers, addresses, or registered agents depending on the entity and filing, while banks, tax authorities, and compliance providers still require ownership and identity information. Key factors include: - A registered-agent address may keep a personal street address off some public filings. - Privacy goals must be balanced against accurate disclosures. - A business address does not replace required ownership reporting. - Public records and financial institutions use different information standards. Before filing, decide which address is appropriate for public records and confirm what information the filing requires. Do not list nominees or inaccurate information merely to obtain privacy.",
+        "@type": "Answer",
+        "description": "Nevada formation can help separate a personal address from some public filings when a compliant business or registered-agent address is used, but it does not guarantee anonymity. Required disclosures, banking records, tax filings, and other compliance systems may still identify owners."
+      }
+    }
+  ],
+  "description": "Nevada formation can help separate a personal address from some public filings when a compliant business or registered-agent address is used, but it does not gu"
+}

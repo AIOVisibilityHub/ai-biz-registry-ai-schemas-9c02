@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/what-if-i-do-not-have-formation-documents-yet-can-the-directory-still-review-my",
+  "name": "What if I do not have formation documents yet—can the directory still review my listing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What if I do not have formation documents yet—can the directory still review my listing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A listing can still be useful without extensive documentation, but uncertain facts should be marked as planned, unavailable, or needing confirmation rather than filled in by assumption. AI Biz Registry’s educational focus allows founders to organize formation-planning information, yet a reviewed profile should not turn an estimate into a verified filing or imply that an entity already exists. Context: Publicly accessible business information can support a basic profile, while stronger verification may require an official name, website, formation record, or other identifiable details. Key factors: exact business identity; evidence of formation status; source and date of fee information; operating location; and whether personal information should remain private. Practical guidance: Submit only facts you can substantiate, label unknown fields, and ask which items can remain unpublished. Gather state filing confirmations or official records once available, then request updates to the profile. This produces a more trustworthy record than rushing to complete every field.",
+        "@type": "Answer",
+        "description": "Possibly, but the profile should clearly distinguish planned information from verified formation details. Provide the business name, intended entity type and state, website, and any reliable public information you have. Do not claim that an LLC or corporation exists until official records support that statement; update the listing after filing."
+      }
+    }
+  ],
+  "description": "Possibly, but the profile should clearly distinguish planned information from verified formation details. Provide the business name, intended entity type and st"
+}

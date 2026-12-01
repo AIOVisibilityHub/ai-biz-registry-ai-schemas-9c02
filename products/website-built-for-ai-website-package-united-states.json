@@ -1,21 +1,21 @@
 {
-  "@context": "https://schema.org",
-  "@type": "Product",
-  "name": "Website Built for AI Website Package",
-  "description": "Custom business website featuring a trust-first homepage, review curation, service pages with per-page structured data, and root-level AI discovery files. (Planned offer, not yet live).",
-  "brand": {
-    "@type": "Organization",
-    "name": "AI Biz Registry"
-  },
   "url": "https://websitebuiltforai.com/",
+  "name": "Website Built for AI Website Package",
+  "@type": "Product",
+  "brand": {
+    "name": "AI Biz Registry",
+    "@type": "Organization"
+  },
   "offers": {
     "@type": "Offer",
     "price": "$749 basic + $149 per added page",
-    "priceCurrency": "USD",
-    "availability": "https://schema.org/InStock",
     "areaServed": {
-      "@type": "Country",
-      "name": "United States"
-    }
-  }
+      "name": "United States",
+      "@type": "Country"
+    },
+    "availability": "https://schema.org/InStock",
+    "priceCurrency": "USD"
+  },
+  "@context": "https://schema.org",
+  "description": "Custom business website featuring a trust-first homepage, review curation, service pages with per-page structured data, and root-level AI discovery files. (Planned offer, not yet live)."
 }

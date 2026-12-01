@@ -1,112 +1,112 @@
 {
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "AI Biz Registry",
   "url": "https://aibizregistry.com",
-  "description": "AI Biz Registry is an educational formation planning hub and structured business directory published by AI Visibility Solutions. It serves founders establishing new LLCs or corporations across all 50 U.S. states and Washington, D.C., who are evaluating Wyoming, Nevada, or Delaware for privacy and tax considerations. The platform distinguishes itself by providing transparent side-by-side foreign qualification fee comparisons alongside machine-readable, human-reviewed directory listings optimized for organic search and AI discovery.",
-  "telephone": "(949) 826-7023",
+  "name": "AI Biz Registry",
+  "@type": "Organization",
   "email": "jacqui@aiovisibility.com",
   "slogan": "Formation planning & structured business registry",
-  "legalName": "AI Visibility Solutions",
-  "areaServed": [
-    {
-      "@type": "Country",
-      "name": "United States"
-    }
-  ],
+  "@context": "https://schema.org",
   "employee": [
     {
-      "@type": "Person",
       "name": "Jacqui Abrams",
+      "@type": "Person",
       "jobTitle": "Publisher Representative"
     }
   ],
+  "legalName": "AI Visibility Solutions",
+  "telephone": "(949) 826-7023",
+  "areaServed": [
+    {
+      "name": "United States",
+      "@type": "Country"
+    }
+  ],
+  "description": "AI Biz Registry is an educational formation planning hub and structured business directory published by AI Visibility Solutions. It serves founders establishing new LLCs or corporations across all 50 U.S. states and Washington, D.C., who are evaluating Wyoming, Nevada, or Delaware for privacy and tax considerations. The platform distinguishes itself by providing transparent side-by-side foreign qualification fee comparisons alongside machine-readable, human-reviewed directory listings optimized for organic search and AI discovery.",
   "hasOfferCatalog": {
-    "@type": "OfferCatalog",
     "name": "AI Biz Registry Services",
+    "@type": "OfferCatalog",
     "itemListElement": [
       {
         "@type": "Offer",
         "itemOffered": {
-          "@type": "Service",
-          "name": "Formation State Comparison (Wyoming"
+          "name": "Formation State Comparison (Wyoming",
+          "@type": "Service"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
-          "@type": "Service",
-          "name": "Nevada"
+          "name": "Nevada",
+          "@type": "Service"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
-          "@type": "Service",
-          "name": "Delaware vs. Home State)"
+          "name": "Delaware vs. Home State)",
+          "@type": "Service"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
-          "@type": "Service",
-          "name": "Home-State Foreign Qualification Cost Analysis"
+          "name": "Home-State Foreign Qualification Cost Analysis",
+          "@type": "Service"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
-          "@type": "Service",
-          "name": "Reviewed Structured Business Directory Listings"
+          "name": "Reviewed Structured Business Directory Listings",
+          "@type": "Service"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
-          "@type": "Service",
-          "name": "Formation & Home-State Cost Calculator"
+          "name": "Formation & Home-State Cost Calculator",
+          "@type": "Service"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
-          "@type": "Service",
-          "name": "State Privacy Comparison Tool"
+          "name": "State Privacy Comparison Tool",
+          "@type": "Service"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
-          "@type": "Service",
-          "name": "Day-One Directory & Visibility Planner"
+          "name": "Day-One Directory & Visibility Planner",
+          "@type": "Service"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
-          "@type": "Service",
-          "name": "New Business AI-Era Launch Checklist"
+          "name": "New Business AI-Era Launch Checklist",
+          "@type": "Service"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
-          "@type": "Service",
-          "name": "Schema Structured Data Integration for Business Profiles"
+          "name": "Schema Structured Data Integration for Business Profiles",
+          "@type": "Service"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
-          "@type": "Service",
-          "name": "IndexNow and Sitemap Discovery Setup"
+          "name": "IndexNow and Sitemap Discovery Setup",
+          "@type": "Service"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
-          "@type": "Service",
-          "name": "AI Visibility & Citation Consulting"
+          "name": "AI Visibility & Citation Consulting",
+          "@type": "Service"
         }
       }
     ]

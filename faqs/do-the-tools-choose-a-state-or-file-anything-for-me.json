@@ -1,19 +1,8 @@
 {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "name": "Do the tools choose a state or file anything for me?",
-  "description": "No. The free tools help you compare trade-offs, read public-record facts, and organize launch tasks. They do not select a best state, determine your legal oblig",
   "url": "https://aibizregistry.com/faq/do-the-tools-choose-a-state-or-file-anything-for-me",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Do the tools choose a state or file anything for me?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. The free tools help you compare trade-offs, read public-record facts, and organize launch tasks. They do not select a best state, determine your legal obligations, submit filings, or guarantee privacy or tax savings. Checklist ticks are not saved as an application. Confirm current requirements with official sources and qualified advisers before acting."
-      }
-    }
-  ],
+  "name": "Do the tools choose a state or file anything for me?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
   "speakable": {
     "@type": "SpeakableSpecification",
     "cssSelector": [
@@ -22,5 +11,16 @@
       ".faq-answer",
       "[itemprop=\"acceptedAnswer\"]"
     ]
-  }
+  },
+  "mainEntity": [
+    {
+      "name": "Do the tools choose a state or file anything for me?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "No. The free tools help you compare trade-offs, read public-record facts, and organize launch tasks. They do not select a best state, determine your legal obligations, submit filings, or guarantee privacy or tax savings. Checklist ticks are not saved as an application. Confirm current requirements with official sources and qualified advisers before acting.",
+        "@type": "Answer"
+      }
+    }
+  ],
+  "description": "No. The free tools help you compare trade-offs, read public-record facts, and organize launch tasks. They do not select a best state, determine your legal oblig"
 }

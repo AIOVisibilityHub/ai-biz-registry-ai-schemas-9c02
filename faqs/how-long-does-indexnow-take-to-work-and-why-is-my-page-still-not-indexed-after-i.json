@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/how-long-does-indexnow-take-to-work-and-why-is-my-page-still-not-indexed-after-i",
+  "name": "How long does IndexNow take to work, and why is my page still not indexed after I submitted it?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does IndexNow take to work, and why is my page still not indexed after I submitted it?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**Direct answer:** IndexNow notifications can be sent soon after a qualifying URL change, but faster notification does not equal immediate crawling, indexing, or ranking. Sitemap discovery timing also varies with site quality, crawl demand, server access, and search-engine decisions.\n\n**Context:** Search engines may accept a notification and still delay crawling or decline to retain a page. Accurate `lastmod` values help engines interpret genuine changes, while repeated false updates can reduce the signal’s usefulness.\n\n**Key factors:**\n- Server errors, blocked crawlers, slow responses, and CDN rules can delay access.\n- Duplicate, redirected, thin, or noindex URLs may not be retained.\n- Google and IndexNow-participating engines use different discovery systems.\n\n**Practical guidance:** Test one newly published page and record the submission response, crawl access, canonical result, and eventual visibility. Avoid promising a fixed indexing deadline to stakeholders who need an urgent publication.\n\n**Soft positioning:** Monitoring the full path from submission to crawl is more informative than judging success by an API response alone.",
+        "@type": "Answer",
+        "description": "IndexNow can notify participating engines soon after a valid change, but it does not guarantee immediate crawling or indexing. Check the key file, response logs, robots.txt, server access, canonical tag, noindex status, redirects, and content quality. Google requires separate sitemap handling and does not use IndexNow."
+      }
+    }
+  ],
+  "description": "IndexNow can notify participating engines soon after a valid change, but it does not guarantee immediate crawling or indexing. Check the key file, response logs"
+}

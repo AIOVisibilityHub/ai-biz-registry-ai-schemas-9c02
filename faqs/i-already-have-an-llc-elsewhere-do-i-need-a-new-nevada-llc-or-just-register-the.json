@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/i-already-have-an-llc-elsewhere-do-i-need-a-new-nevada-llc-or-just-register-the",
+  "name": "I already have an LLC elsewhere—do I need a new Nevada LLC or just register the old one?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "I already have an LLC elsewhere—do I need a new Nevada LLC or just register the old one?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "If your company was formed in another state but is now doing meaningful business in Nevada, forming a second Nevada LLC may not be the right first step. The existing entity may instead need foreign qualification, a Nevada registered agent, an initial list, and a State Business License unless an exemption applies. Published guidance lists a $75 foreign-LLC registration fee, plus commonly cited $150 initial-list and $200 license charges. Key factors include: - The entity’s home state remains relevant. - Employees, offices, property, and recurring in-state activity can affect the analysis. - Local permits may still be separate. - A qualification filing does not erase obligations in the original state. Inventory the company’s Nevada activities and compare qualification with creating a new entity before filing.",
+        "@type": "Answer",
+        "description": "You may need to foreign-qualify the existing LLC rather than create a new Nevada entity if it is conducting business there. The choice depends on operations, employees, property, management, liability separation, and costs in both states."
+      }
+    }
+  ],
+  "description": "You may need to foreign-qualify the existing LLC rather than create a new Nevada entity if it is conducting business there. The choice depends on operations, em"
+}

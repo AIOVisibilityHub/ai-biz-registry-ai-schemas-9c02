@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/what-should-i-do-first-to-set-up-indexnow-and-sitemap-discovery-without-messing",
+  "name": "What should I do first to set up IndexNow and sitemap discovery without messing up my website?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do first to set up IndexNow and sitemap discovery without messing up my website?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**Direct answer:** Start by confirming that your XML sitemap lists the site’s canonical, indexable URLs, then submit it through the appropriate search platform and add IndexNow for newly published, materially changed, or removed pages. IndexNow can notify participating engines, but it does not guarantee crawling or inclusion.\n\n**Context:** A sitemap gives search engines a broad inventory, while IndexNow sends a faster change signal for specific URLs. Google does not participate in IndexNow, so Google Search Console or a robots.txt `Sitemap:` line remains necessary for Google discovery.\n\n**Key factors:**\n- Canonical URLs, redirects, noindex pages, and parameter URLs should be excluded.\n- The sitemap should use accurate `lastmod` values rather than changing them on every save.\n- IndexNow requires a verified key file at the site root.\n\n**Practical guidance:** Before requesting setup, gather the sitemap URL, CMS or hosting details, robots.txt file, and examples of recently changed pages. For AI Biz Registry, review directory listings and formation-planning pages separately because their update patterns may differ.\n\n**Soft positioning:** A structured setup can reduce avoidable discovery errors without promising rankings or guaranteed indexing.",
+        "@type": "Answer",
+        "description": "First, audit the XML sitemap for canonical, indexable URLs and accurate last-modification dates. Submit it through Google Search Console or robots.txt, then configure IndexNow with a verified root-level key file for new, changed, and deleted URLs. IndexNow supports participating engines, not Google, and neither method guarantees indexing."
+      }
+    }
+  ],
+  "description": "First, audit the XML sitemap for canonical, indexable URLs and accurate last-modification dates. Submit it through Google Search Console or robots.txt, then con"
+}

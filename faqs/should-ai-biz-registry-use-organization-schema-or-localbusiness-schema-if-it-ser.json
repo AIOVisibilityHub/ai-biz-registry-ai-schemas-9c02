@@ -1,0 +1,27 @@
+{
+  "url": "https://aibizregistry.com/faq/should-ai-biz-registry-use-organization-schema-or-localbusiness-schema-if-it-ser",
+  "name": "Should AI Biz Registry use Organization schema or LocalBusiness schema if it serves founders across the entire U.S.?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should AI Biz Registry use Organization schema or LocalBusiness schema if it serves founders across the entire U.S.?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Start by deciding whether the page describes AI Biz Registry as an organization, a directory, or a specific formation-planning resource. For this business, Organization markup is generally more suitable than LocalBusiness markup because the profile describes an educational hub serving founders nationwide rather than a customer-facing storefront with a public physical address. Google recommends using the most specific Organization subtype that accurately matches the entity and using LocalBusiness markup for qualifying physical businesses.\n\nContext: Structured data helps search engines interpret visible business information; it does not replace a Google Business Profile or guarantee enhanced search features. The markup should reflect facts that appear on the page, such as the AI Biz Registry name, website, publisher relationship stated in approved business information, service description, and United States coverage.\n\nKey factors:\n- Whether a verifiable public street address exists.\n- Whether the page represents the organization or an individual directory listing.\n- Whether every property is supported by visible page content.\n\nPractical guidance: Build one clean entity record first, connect relevant pages with a stable identifier, and validate it before publishing. Avoid adding unsupported locations, ratings, prices, or claims merely because the fields exist.\n\nAI Biz Registry can use this review-first approach to keep formation-planning information distinct from directory records.",
+        "@type": "Answer",
+        "description": "Use Organization markup when the page represents AI Biz Registry as a nationwide educational formation-planning hub without a qualifying public storefront. Use LocalBusiness only when a specific physical business location is accurately represented with the required details. Choose the type based on the real entity and visible page content, not the desired search appearance."
+      }
+    }
+  ],
+  "description": "Use Organization markup when the page represents AI Biz Registry as a nationwide educational formation-planning hub without a qualifying public storefront. Use"
+}
