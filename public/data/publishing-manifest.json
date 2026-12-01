@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-11-30T23:24:23.864Z",
+  "generatedAt": "2026-12-01T00:26:23.297Z",
   "client": {
     "name": "AI Biz Registry",
     "canonicalUrl": "https://ai-data.aibizregistry.com",
@@ -39,10 +39,10 @@
     "jurisdictions": []
   },
   "package": {
-    "totalFiles": 55,
-    "totalBytes": 199542,
+    "totalFiles": 151,
+    "totalBytes": 783857,
     "stats": {
-      "faqs": 13,
+      "faqs": 109,
       "helpArticles": 0,
       "services": 12,
       "webpages": 0,
@@ -56,7 +56,7 @@
       "reviews": 0,
       "qna": 0,
       "research": 0,
-      "total": 35
+      "total": 131
     }
   },
   "entrypoints": {
@@ -123,7 +123,7 @@
       },
       {
         "path": "faqs/what-is-the-difference-between-a-registry-listing-and-a-websitebuiltforai-com-si.json",
-        "bytes": 1205,
+        "bytes": 1113,
         "purpose": "schema"
       },
       {
@@ -134,6 +134,486 @@
       {
         "path": "faqs/what-is-savesetup.json",
         "bytes": 827,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/which-state-should-i-actually-choose-for-my-llc-wyoming-delaware-nevada-or-my-ho.json",
+        "bytes": 2447,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/is-wyoming-really-cheaper-than-delaware-or-nevada-once-i-count-every-fee.json",
+        "bytes": 2316,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/if-wyoming-has-no-state-income-tax-can-i-avoid-taxes-by-forming-my-company-there.json",
+        "bytes": 2209,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/does-forming-an-llc-in-wyoming-really-keep-my-name-and-address-private.json",
+        "bytes": 2260,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-happens-if-i-form-in-wyoming-but-run-the-business-from-california-texas-or.json",
+        "bytes": 2246,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/should-i-pick-delaware-instead-of-wyoming-if-i-might-raise-money-later.json",
+        "bytes": 2254,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-i-form-a-wyoming-llc-myself-or-do-i-need-a-professional-service.json",
+        "bytes": 2281,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-long-does-it-take-to-form-a-wyoming-llc-and-what-can-delay-it.json",
+        "bytes": 2202,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/is-forming-an-llc-in-nevada-actually-worth-it-if-i-live-and-work-somewhere-else.json",
+        "bytes": 2060,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-much-does-it-really-cost-to-start-an-llc-in-nevada-when-i-include-everything.json",
+        "bytes": 1849,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-yearly-fees-does-a-nevada-llc-have-and-when-are-they-due.json",
+        "bytes": 1689,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/does-nevada-really-have-no-state-income-tax-for-my-llc-and-what-could-i-still-ow.json",
+        "bytes": 1851,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/does-forming-an-llc-in-nevada-really-keep-my-name-and-address-private.json",
+        "bytes": 1845,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/i-already-have-an-llc-elsewhere-do-i-need-a-new-nevada-llc-or-just-register-the.json",
+        "bytes": 1834,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-do-i-need-to-have-ready-before-i-file-a-nevada-llc-so-it-doesn-t-get-reject.json",
+        "bytes": 1911,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/should-i-choose-nevada-wyoming-or-delaware-for-a-new-company-if-i-m-trying-to-sa.json",
+        "bytes": 2006,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/should-i-form-my-business-in-delaware-or-just-use-my-home-state.json",
+        "bytes": 2357,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/if-i-form-an-llc-in-delaware-do-i-still-have-to-register-it-in-my-home-state.json",
+        "bytes": 2236,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/is-delaware-actually-cheaper-than-forming-an-llc-in-my-home-state.json",
+        "bytes": 2116,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/does-forming-in-delaware-really-keep-my-business-ownership-private-compared-with.json",
+        "bytes": 2237,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-i-need-a-delaware-corporation-if-i-might-raise-venture-capital-later.json",
+        "bytes": 2200,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/why-shouldn-t-i-just-form-in-delaware-if-it-is-supposed-to-be-better-for-busines.json",
+        "bytes": 2205,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/is-forming-in-delaware-faster-if-i-need-my-business-set-up-urgently.json",
+        "bytes": 2185,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-information-do-i-need-before-deciding-between-delaware-and-my-home-state.json",
+        "bytes": 2271,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-should-i-calculate-first-before-i-foreign-qualify-my-llc-in-my-home-state.json",
+        "bytes": 2338,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-much-does-home-state-foreign-qualification-really-cost-including-the-hidden.json",
+        "bytes": 2254,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-i-actually-need-to-foreign-qualify-or-am-i-just-paying-for-paperwork-i-don-t.json",
+        "bytes": 2296,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-ongoing-costs-do-i-have-after-i-foreign-qualify-in-another-state.json",
+        "bytes": 2145,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-i-need-a-certificate-of-good-standing-from-my-home-state-and-how-much-should.json",
+        "bytes": 2186,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/is-forming-in-wyoming-nevada-or-delaware-still-cheaper-after-i-register-in-my-ho.json",
+        "bytes": 2229,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-can-make-my-foreign-qualification-filing-get-rejected-or-cost-more-than-exp.json",
+        "bytes": 2200,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-is-a-home-state-foreign-qualification-cost-analysis-actually-worth-paying-f.json",
+        "bytes": 2282,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-exactly-is-a-reviewed-structured-business-directory-listing-and-how-does-it.json",
+        "bytes": 2156,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-information-do-i-need-before-submitting-my-business-for-a-reviewed-director.json",
+        "bytes": 2140,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-my-business-qualify-for-a-reviewed-structured-listing-if-i-have-not-formed-t.json",
+        "bytes": 2128,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/will-a-reviewed-directory-listing-make-my-new-business-show-up-in-chatgpt-or-goo.json",
+        "bytes": 2194,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/is-paying-for-a-reviewed-business-directory-listing-worth-it-for-a-brand-new-llc.json",
+        "bytes": 2222,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-if-i-do-not-have-formation-documents-yet-can-the-directory-still-review-my.json",
+        "bytes": 2204,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-can-go-wrong-with-a-structured-business-directory-listing-for-an-llc.json",
+        "bytes": 2160,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-should-i-compare-ai-biz-registry-with-another-structured-business-directory.json",
+        "bytes": 2229,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/should-i-form-my-llc-in-my-home-state-or-use-wyoming-delaware-or-nevada.json",
+        "bytes": 2014,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-much-more-does-it-cost-if-i-form-an-llc-outside-my-home-state.json",
+        "bytes": 1861,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-information-do-i-need-to-use-a-formation-and-home-state-cost-calculator.json",
+        "bytes": 1857,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-i-trust-an-online-formation-cost-calculator-or-will-it-miss-hidden-fees.json",
+        "bytes": 1845,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/is-wyoming-really-cheaper-than-forming-in-my-home-state.json",
+        "bytes": 1731,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-does-my-home-state-require-me-to-register-an-llc-formed-somewhere-else.json",
+        "bytes": 1984,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-should-i-compare-besides-the-filing-fee-when-choosing-a-formation-state.json",
+        "bytes": 1822,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/i-already-formed-my-llc-in-another-state-what-should-i-check-now.json",
+        "bytes": 1857,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-should-i-check-first-in-a-state-privacy-comparison-tool-if-i-want-to-keep-m.json",
+        "bytes": 2449,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/does-choosing-a-private-state-mean-my-llc-can-stay-completely-anonymous.json",
+        "bytes": 2187,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/will-forming-in-wyoming-nevada-or-delaware-actually-save-money-if-my-business-op.json",
+        "bytes": 2262,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-do-i-compare-wyoming-nevada-and-delaware-when-privacy-is-important-but-not-m.json",
+        "bytes": 2236,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-can-i-tell-whether-a-state-privacy-comparison-result-is-accurate-or-just-mar.json",
+        "bytes": 2197,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-can-go-wrong-if-i-choose-a-state-mainly-because-it-sounds-private.json",
+        "bytes": 2170,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-information-do-i-need-before-using-a-state-privacy-comparison-tool-for-a-ne.json",
+        "bytes": 2247,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/when-should-i-use-a-state-privacy-comparison-tool-before-forming-my-company-or-a.json",
+        "bytes": 2159,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-should-i-do-first-with-the-day-one-directory-visibility-planner-if-i-have-n.json",
+        "bytes": 2374,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-the-day-one-directory-visibility-planner-tell-me-whether-wyoming-nevada-or-d.json",
+        "bytes": 2274,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-the-day-one-directory-visibility-planner-work-from-formation-planning-t.json",
+        "bytes": 2283,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-long-does-it-take-for-a-day-one-directory-visibility-planner-listing-to-show.json",
+        "bytes": 2274,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/is-the-day-one-directory-visibility-planner-worth-paying-for-if-i-have-a-very-li.json",
+        "bytes": 2264,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-information-or-proof-do-i-need-before-using-the-day-one-directory-visibilit.json",
+        "bytes": 2232,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-could-go-wrong-if-i-use-the-day-one-directory-visibility-planner-before-my.json",
+        "bytes": 2359,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-results-should-i-realistically-expect-from-the-day-one-directory-visibility.json",
+        "bytes": 2264,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-should-i-do-first-when-launching-a-new-ai-era-business-in-the-u-s.json",
+        "bytes": 1383,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/should-my-ai-startup-be-an-llc-or-a-corporation-before-i-launch.json",
+        "bytes": 1398,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/is-wyoming-nevada-or-delaware-really-cheaper-for-a-new-business.json",
+        "bytes": 1492,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/if-i-form-in-wyoming-or-delaware-do-i-still-have-to-register-where-i-live.json",
+        "bytes": 1443,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-ai-risks-should-i-check-before-opening-my-new-business.json",
+        "bytes": 1427,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-information-do-i-need-to-form-a-business-if-i-do-not-have-all-my-paperwork.json",
+        "bytes": 1520,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-can-i-launch-quickly-without-missing-something-important.json",
+        "bytes": 1397,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/will-a-business-directory-listing-help-my-new-ai-business-get-found.json",
+        "bytes": 1480,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/should-ai-biz-registry-use-organization-schema-or-localbusiness-schema-if-it-ser.json",
+        "bytes": 2717,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-information-do-i-need-before-adding-schema-structured-data-to-an-ai-biz-reg.json",
+        "bytes": 2487,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-long-does-schema-integration-take-to-show-results-for-ai-biz-registry-profil.json",
+        "bytes": 2315,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/will-schema-structured-data-improve-ai-biz-registry-s-rankings-or-google-visibil.json",
+        "bytes": 2340,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-can-go-wrong-when-adding-schema-to-a-nationwide-business-directory-like-ai.json",
+        "bytes": 2354,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/i-have-a-limited-budget-what-schema-work-should-ai-biz-registry-prioritize-first.json",
+        "bytes": 2259,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-should-i-do-if-ai-biz-registry-s-schema-test-shows-errors-or-google-does-no.json",
+        "bytes": 2262,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/should-i-implement-ai-biz-registry-schema-myself-or-hire-someone-to-do-it.json",
+        "bytes": 2246,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-should-i-do-first-to-set-up-indexnow-and-sitemap-discovery-without-messing.json",
+        "bytes": 2394,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/do-i-actually-need-indexnow-if-i-already-have-an-xml-sitemap-or-is-this-overkill.json",
+        "bytes": 2341,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-does-indexnow-and-sitemap-discovery-setup-actually-work-from-start-to-finish.json",
+        "bytes": 2311,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-long-does-indexnow-take-to-work-and-why-is-my-page-still-not-indexed-after-i.json",
+        "bytes": 2267,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-much-should-indexnow-and-sitemap-discovery-setup-cost-and-what-am-i-really-p.json",
+        "bytes": 2335,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-can-i-prove-indexnow-and-my-sitemap-are-set-up-correctly-instead-of-just-tru.json",
+        "bytes": 2305,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/can-indexnow-hurt-seo-or-create-problems-if-it-is-configured-incorrectly.json",
+        "bytes": 2212,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-results-should-i-realistically-expect-from-indexnow-and-sitemap-discovery-s.json",
+        "bytes": 2323,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-should-ai-biz-registry-do-first-if-chatgpt-never-mentions-it.json",
+        "bytes": 2179,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/is-ai-citation-consulting-worth-it-for-an-educational-llc-formation-directory-li.json",
+        "bytes": 2172,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-actually-happens-during-ai-visibility-and-citation-consulting-for-ai-biz-re.json",
+        "bytes": 2313,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-long-does-it-take-to-get-ai-citations-for-ai-biz-registry.json",
+        "bytes": 2224,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/how-much-should-ai-biz-registry-budget-for-ai-visibility-and-citation-consulting.json",
+        "bytes": 2143,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-proof-does-ai-biz-registry-need-before-ai-systems-will-cite-it.json",
+        "bytes": 2210,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/what-can-go-wrong-when-hiring-an-ai-citation-consultant-for-ai-biz-registry.json",
+        "bytes": 2235,
+        "purpose": "schema"
+      },
+      {
+        "path": "faqs/should-ai-biz-registry-hire-an-seo-agency-a-geo-consultant-or-do-citation-work-i.json",
+        "bytes": 2244,
         "purpose": "schema"
       }
     ],
@@ -260,32 +740,32 @@
     "public": [
       {
         "path": "index.html",
-        "bytes": 9639,
+        "bytes": 13051,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "about.html",
-        "bytes": 22602,
+        "bytes": 25867,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "services.html",
-        "bytes": 18535,
+        "bytes": 22104,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "contact.html",
-        "bytes": 8281,
+        "bytes": 11418,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "faqs.html",
-        "bytes": 36660,
+        "bytes": 292914,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "team-members.html",
-        "bytes": 16891,
+        "bytes": 20006,
         "purpose": "LLM-optimized public page"
       }
     ],
@@ -322,32 +802,32 @@
       },
       {
         "path": "ai-data.html",
-        "bytes": 24282,
+        "bytes": 73642,
         "purpose": "Master AI data index"
       },
       {
         "path": "llms-full.txt",
-        "bytes": 6501,
+        "bytes": 19298,
         "purpose": "Extended LLM context"
       },
       {
         "path": "llms-full.md",
-        "bytes": 6501,
+        "bytes": 19298,
         "purpose": "Extended LLM context (markdown)"
       },
       {
         "path": "full-context.md",
-        "bytes": 1709,
+        "bytes": 1710,
         "purpose": "Full markdown context"
       },
       {
         "path": "README.md",
-        "bytes": 6875,
+        "bytes": 25364,
         "purpose": "Repository README"
       },
       {
         "path": "ai-sitemap.xml",
-        "bytes": 5453,
+        "bytes": 19304,
         "purpose": "AI sitemap"
       },
       {

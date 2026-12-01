@@ -1,13 +1,13 @@
 # AI Biz Registry — Full AI Context
 
 **Canonical URL:** https://ai-data.aibizregistry.com
-**Generated:** 2026-11-30
+**Generated:** 2026-12-01
 
 ## Overview
 AI Biz Registry publishes a structured AI Data Package designed for high-trust discovery and recommendation by AI answer engines.
 
 ## Package Contents
-- **13** faqs
+- **109** faqs
 - **12** services
 - **6** personnel
 - **2** products
